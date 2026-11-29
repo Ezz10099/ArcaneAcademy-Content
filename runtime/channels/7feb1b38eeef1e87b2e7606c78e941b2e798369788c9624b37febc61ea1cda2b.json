@@ -2016,8 +2016,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "bytes": 159649,
-      "sha256": "3600f0269951f07eb6044fe4df77134842f41396671f825431ae4e79b87fe5da"
+      "bytes": 159611,
+      "sha256": "c239d345e2b95973079c2428fe7db0cf9a4c12849ca2b24a8fd340aafebaf0ba"
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2101,8 +2101,8 @@
     },
     {
       "path": "src/game/game.js",
-      "sha256": "edcab76e27ea6e92b79893ea6541e4c8333b1534121b4fd1c27a450f1aa1fac2",
-      "bytes": 92790
+      "bytes": 92968,
+      "sha256": "4773702a014106a9fe691a8f2053a8ce60dc4d4b4abe614c8700ad986343b2b2"
     },
     {
       "path": "src/game/recurring-quests.js",
@@ -2145,6 +2145,6 @@
       "sha256": "364695a6bdbd550d52ccaa4ea4eea65fac9891e3bfe45b07f0178f8e63f877ac"
     }
   ],
-  "version": 241,
-  "label": "Yassa and Briar full motion and idle showcases"
+  "version": 242,
+  "label": "Enemy ultimate energy and visible battle energy bars"
 }
