@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 239,
-  "label": "Yassa hit reaction",
+  "version": 240,
+  "label": "Yassa and Briar Guard cast effects",
   "entry": "index.html",
   "files": [
     {
@@ -2013,8 +2013,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "2319565e6142d9e74291e2ea8f1f4f8ac84df0e993210787c6e13f7cd9956cf6",
-      "bytes": 155861
+      "sha256": "d46f0a6fbc23968cf841c9ad6db024d1931b879233dbdf914549f6bd7d0825b9",
+      "bytes": 158525
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2038,8 +2038,8 @@
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "ae2694b1e05458f24e820503e11655b160ba3505fadab45ace673dc71dbba3bd",
-      "bytes": 6188
+      "sha256": "8cd8fe739ac73f781fc3ff0be67b8074da7a83e723bf14a597b55442d83723c4",
+      "bytes": 6429
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
