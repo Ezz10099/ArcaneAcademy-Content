@@ -2016,8 +2016,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "bytes": 159611,
-      "sha256": "c239d345e2b95973079c2428fe7db0cf9a4c12849ca2b24a8fd340aafebaf0ba"
+      "sha256": "9b987af673cb6eaa0fd82ad5ff4c52da1fd716f0cb9b9cf5bf95572863bc813c",
+      "bytes": 164020
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2041,8 +2041,13 @@
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "bytes": 6359,
-      "sha256": "0367e1d403b850dc73ff81f4964f8a1ce986c582236925a65094a1af7b0a426e"
+      "sha256": "6682e6ce176d63ea4b42c54429a09a4fb49351b28f1458f9cdedc312739eac6c",
+      "bytes": 6090
+    },
+    {
+      "path": "src/battle/stage2-rig-vfx.js",
+      "sha256": "5b8981b2dbecea64f00a1d1d850685bfb4eb1e01a09f774807b1e642907abd4e",
+      "bytes": 18256
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
@@ -2145,6 +2150,6 @@
       "sha256": "364695a6bdbd550d52ccaa4ea4eea65fac9891e3bfe45b07f0178f8e63f877ac"
     }
   ],
-  "version": 242,
-  "label": "Enemy ultimate energy and visible battle energy bars"
+  "version": 243,
+  "label": "Yassa frost effects and Briar Guard shield ram"
 }
