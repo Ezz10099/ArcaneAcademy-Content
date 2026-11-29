@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 238,
-  "label": "Yassa and Briar Guard skeletal combat preview",
+  "version": 239,
+  "label": "Yassa hit reaction",
   "entry": "index.html",
   "files": [
     {
@@ -2013,8 +2013,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "bytes": 155697,
-      "sha256": "9cb527a862b2652f2f493c2432aa57d3ad63a8b72ea3e69bd31593cc4ed1ef75"
+      "sha256": "2319565e6142d9e74291e2ea8f1f4f8ac84df0e993210787c6e13f7cd9956cf6",
+      "bytes": 155861
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2038,8 +2038,8 @@
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "bytes": 4692,
-      "sha256": "d4cc202effec1db7b5f0e9f8fafdf15fed7a4d115aec58a33db3f9f4d663ebf8"
+      "sha256": "ae2694b1e05458f24e820503e11655b160ba3505fadab45ace673dc71dbba3bd",
+      "bytes": 6188
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
