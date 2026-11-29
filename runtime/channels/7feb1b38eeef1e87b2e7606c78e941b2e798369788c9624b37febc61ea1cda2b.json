@@ -1961,8 +1961,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "44479becb90cd80ee52a11a52e7a937edb4fde9bf851d1ae701d861a4b28500c",
-      "bytes": 168864
+      "bytes": 169146,
+      "sha256": "c9a925b199fd5eb5d84572765a1726fabc45919e10d946b922e39d2f0f277bd1"
     },
     {
       "path": "manifest.webmanifest",
@@ -1995,14 +1995,19 @@
       "sha256": "cf47204ba0be5397be46062d935d3739b5b91cd55d972d6fb0efc67ff9472d10"
     },
     {
+      "path": "src/animation/idle-showcase.js",
+      "bytes": 4254,
+      "sha256": "2795705ece3b21125fc191760497da2dcec83cfbb1f26dbad4a6e5d600d4a3f8"
+    },
+    {
       "path": "src/battle/approved-character-art.js",
       "sha256": "c59355d6b08d7aad01b324f7964bf52aab9d863fe4a2d0cecea19542a86ad255",
       "bytes": 1163
     },
     {
       "path": "src/battle/briar-guard-battle-rig.js",
-      "bytes": 445525,
-      "sha256": "861f7d89b881f1993e2f71862d1b19066953a9ec77038c631e6cee7da4503666"
+      "bytes": 392923,
+      "sha256": "c6e579fe5e87d52ed6c72247bd76cdce2fe6ef89deaca1276a09c8f3433f1469"
     },
     {
       "path": "src/battle/location-battle-art.js",
@@ -2011,8 +2016,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "d46f0a6fbc23968cf841c9ad6db024d1931b879233dbdf914549f6bd7d0825b9",
-      "bytes": 158525
+      "bytes": 159649,
+      "sha256": "3600f0269951f07eb6044fe4df77134842f41396671f825431ae4e79b87fe5da"
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2026,8 +2031,8 @@
     },
     {
       "path": "src/battle/stage1-rig-core.js",
-      "sha256": "5a0c58e7f19cbb23fad63e5da7b80f199740d4caad94a8c0a98daafa3341a5eb",
-      "bytes": 5289
+      "bytes": 5531,
+      "sha256": "9c628cb742fc0c86191823553c4dfc453e34f27668e2ab82e9e9f01dcfe47c06"
     },
     {
       "path": "src/battle/stage1-rig-data.js",
@@ -2036,8 +2041,8 @@
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "8cd8fe739ac73f781fc3ff0be67b8074da7a83e723bf14a597b55442d83723c4",
-      "bytes": 6429
+      "bytes": 6359,
+      "sha256": "0367e1d403b850dc73ff81f4964f8a1ce986c582236925a65094a1af7b0a426e"
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
@@ -2051,8 +2056,8 @@
     },
     {
       "path": "src/battle/yssa-battle-rig.js",
-      "bytes": 376787,
-      "sha256": "d4a85054295e7d221476e17c057484b80b8ba8fb33f63550d914044d343d15bd"
+      "bytes": 315471,
+      "sha256": "0ac733022c079d7e59dbd3fcfcb9cc3f1997f61a630d0cd2289ad411b3258518"
     },
     {
       "path": "src/game/archive.js",
@@ -2136,10 +2141,10 @@
     },
     {
       "path": "style.css",
-      "sha256": "730895da31c4c15c836d2b365d9268ff4f91d5f9b8f5f54a5f8e63dbe5ef3677",
-      "bytes": 401696
+      "bytes": 401915,
+      "sha256": "364695a6bdbd550d52ccaa4ea4eea65fac9891e3bfe45b07f0178f8e63f877ac"
     }
   ],
-  "version": 240,
-  "label": "Yassa and Briar Guard cast effects"
+  "version": 241,
+  "label": "Yassa and Briar full motion and idle showcases"
 }
