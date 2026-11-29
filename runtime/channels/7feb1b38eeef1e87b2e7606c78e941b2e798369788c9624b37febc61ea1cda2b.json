@@ -2000,14 +2000,19 @@
       "bytes": 1163
     },
     {
+      "path": "src/battle/briar-guard-battle-rig.js",
+      "bytes": 445525,
+      "sha256": "861f7d89b881f1993e2f71862d1b19066953a9ec77038c631e6cee7da4503666"
+    },
+    {
       "path": "src/battle/location-battle-art.js",
       "sha256": "9f2c45963a233173a08dd4b5c2c6e3e06ad2dbed691496c637179dbdba1f6f33",
       "bytes": 2578
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "03c95f4404efa037cadb5f7dc1b4997c214308e410d548bb38bbac829a58137b",
-      "bytes": 155169
+      "bytes": 155697,
+      "sha256": "9cb527a862b2652f2f493c2432aa57d3ad63a8b72ea3e69bd31593cc4ed1ef75"
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2026,13 +2031,13 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "3c45d9bd0487a1dc355e90ecf753d4867a4260ed366c7bd5d1896cf139c3411b",
-      "bytes": 448114
+      "bytes": 448423,
+      "sha256": "760f0f56163c1a843ec44f06888a4ee86acd75dcb434bda7cc5faad7a40807de"
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "e137fd370aa64e165040e6019385726301436e45a1fdb6f4b4f8f7223adcb4fd",
-      "bytes": 3340
+      "bytes": 4692,
+      "sha256": "d4cc202effec1db7b5f0e9f8fafdf15fed7a4d115aec58a33db3f9f4d663ebf8"
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
@@ -2043,6 +2048,11 @@
       "path": "src/battle/vfx/MeleeRun.js",
       "sha256": "5e3ad6d3a9797b10b57e815ea19252454a8a8ae6211e70eb991a46793d9c80d2",
       "bytes": 12084
+    },
+    {
+      "path": "src/battle/yssa-battle-rig.js",
+      "bytes": 376787,
+      "sha256": "d4a85054295e7d221476e17c057484b80b8ba8fb33f63550d914044d343d15bd"
     },
     {
       "path": "src/game/archive.js",
@@ -2130,6 +2140,6 @@
       "bytes": 401696
     }
   ],
-  "version": 237,
-  "label": "Cinder and Forest Scout weapon effects and audio"
+  "version": 238,
+  "label": "Yassa and Briar Guard skeletal combat preview"
 }
