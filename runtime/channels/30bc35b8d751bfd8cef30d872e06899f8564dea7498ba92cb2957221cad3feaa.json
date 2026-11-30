@@ -2316,10 +2316,10 @@
     },
     {
       "path": "style.css",
-      "sha256": "d95bf7b71064f38aa9a37bb832f6cdb0ab77f3931c55d03cae706cfaf6d3f7c1",
-      "bytes": 401994
+      "sha256": "782d65fe361ea281ae4a8d6e1007e382b155f2771a91c69d6fabad47ab26a048",
+      "bytes": 402511
     }
   ],
-  "version": 254,
-  "label": "Cinder Vale and Frost Warden Kael redesigns"
+  "version": 255,
+  "label": "Larger Cinder Vale and Frost Warden Kael showcases"
 }
