@@ -2326,10 +2326,10 @@
     },
     {
       "path": "style.css",
-      "sha256": "c3748ed9acc2e4a1db679e7cf6de504e1e871770c2be3004dcd790c37961c5df",
-      "bytes": 402167
+      "sha256": "c33988e3649c59737079bffdd748b90171a3ac987b71ee08876777db544bf685",
+      "bytes": 402352
     }
   ],
-  "version": 256,
-  "label": "Original Cinder Vale and Frost Warden Kael poses"
+  "version": 257,
+  "label": "Slightly taller Cinder Vale showcase"
 }
