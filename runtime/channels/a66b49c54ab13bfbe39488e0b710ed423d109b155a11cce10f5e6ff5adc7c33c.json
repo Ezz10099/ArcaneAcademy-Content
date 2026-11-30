@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 250,
-  "label": "Tavian and Violet Stalker slower run timing",
+  "version": 251,
+  "label": "Cinder and Forest Scout run speed matched to Tavian",
   "entry": "index.html",
   "files": [
     {
@@ -2183,8 +2183,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "46eb37f1de8719f0fb3361fc3cc170827003b5617dde865685e538e4ab4bfc10",
-      "bytes": 449975
+      "sha256": "0cf0724ab16a9e939b6a9552a30c9928bdf15d912d97c3c846cc3bfbf9a071b3",
+      "bytes": 450457
     },
     {
       "path": "src/battle/stage1-rig-view.js",
