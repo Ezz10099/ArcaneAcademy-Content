@@ -2036,8 +2036,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "44b490d5a779fec6c8156d47ae622b7e1b2543b084dea2267a515915b101a898",
-      "bytes": 174353
+      "sha256": "b874bd5821e584fcd03a050439490487c40c9054565c5c21adbc969ca7cb8b3c",
+      "bytes": 175348
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2056,8 +2056,8 @@
     },
     {
       "path": "src/battle/roster-preview-effects.js",
-      "sha256": "7e4018150f03ca2911d9ac9678744571f8977b7f0f9fc15028791ccd5d13c0b7",
-      "bytes": 18015
+      "sha256": "e49b67f663805e55b22cf71453a16fc889ba5bb34f4a35c61e6dd63378d03f96",
+      "bytes": 21394
     },
     {
       "path": "src/battle/stage1-animation-player.js",
@@ -2071,8 +2071,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "4c7dd36ee8756e8e583395d037313f5fa03327b5166b809d253ad3246bb777de",
-      "bytes": 449522
+      "sha256": "32d0e6aa97973cc9acc6c20fecb2fb1bf2ae9d42a9e8fdabef0890375136759f",
+      "bytes": 449787
     },
     {
       "path": "src/battle/stage1-rig-view.js",
@@ -2085,6 +2085,16 @@
       "bytes": 18256
     },
     {
+      "path": "src/battle/tavian-battle-rig.js",
+      "sha256": "2fca317cfaea537c7370c711fb7c6eb43bf422a7963c88bd849a595bd26ddfad",
+      "bytes": 77140
+    },
+    {
+      "path": "src/battle/tavian-violet-effects.js",
+      "sha256": "2d3300f939eb5572a2ba133121b18c9333853788303b322c3e223dbe763045e8",
+      "bytes": 25356
+    },
+    {
       "path": "src/battle/vfx/CharacterRig.js",
       "sha256": "0575e22d47065da729d8ee0208d2a09e2fb23f4e0ddd613391010fcfb99647f4",
       "bytes": 2401
@@ -2093,6 +2103,11 @@
       "path": "src/battle/vfx/MeleeRun.js",
       "sha256": "5e3ad6d3a9797b10b57e815ea19252454a8a8ae6211e70eb991a46793d9c80d2",
       "bytes": 12084
+    },
+    {
+      "path": "src/battle/violet-stalker-battle-rig.js",
+      "sha256": "a66ea40905da2eebb38ddb4b5105261293f90d647707764a12047dd7b5240332",
+      "bytes": 68815
     },
     {
       "path": "src/battle/wild-magic-echo-preview-rig.js",
@@ -2190,6 +2205,6 @@
       "bytes": 401994
     }
   ],
-  "version": 246,
-  "label": "Dusk authored run entrance"
+  "version": 247,
+  "label": "Tavian and Violet Stalker battle animations"
 }
