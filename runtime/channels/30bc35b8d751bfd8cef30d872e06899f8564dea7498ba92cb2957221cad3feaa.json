@@ -2020,6 +2020,11 @@
       "bytes": 18063
     },
     {
+      "path": "src/battle/dusk-entrance-rig.js",
+      "sha256": "f8ba5ceb41592dc08fc1b1ebebabdbbde8daa2ef7b32c48adad91b66b17b7f68",
+      "bytes": 239079
+    },
+    {
       "path": "src/battle/dusk-preview-rig.js",
       "sha256": "99f7c07d8fd339b74843e8b22614447a4311a57441bd26096d433e8a768f851b",
       "bytes": 175529
@@ -2031,8 +2036,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "c864f5ee97336cad60ebeb96fb88507a57cf07d58b156238f6938c2fed19e891",
-      "bytes": 173605
+      "sha256": "44b490d5a779fec6c8156d47ae622b7e1b2543b084dea2267a515915b101a898",
+      "bytes": 174353
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2066,13 +2071,13 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "73f3c1c13d7be772c6c092414a2e5b1837d46581c77fe8808cf453af52178e58",
-      "bytes": 449250
+      "sha256": "4c7dd36ee8756e8e583395d037313f5fa03327b5166b809d253ad3246bb777de",
+      "bytes": 449522
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "b246b098ef0f4fab6b0901c783c2e0d05e2a8e7dd64e8e8ae1ba6e0d0183477e",
-      "bytes": 9235
+      "sha256": "0d516844ff98433d52de8566f74fbcb7f9f25b5710c81b539583f32caf50acb4",
+      "bytes": 9448
     },
     {
       "path": "src/battle/stage2-rig-vfx.js",
@@ -2185,6 +2190,6 @@
       "bytes": 401994
     }
   ],
-  "version": 245,
-  "label": "Combatants enter directly into attack range"
+  "version": 246,
+  "label": "Dusk authored run entrance"
 }
