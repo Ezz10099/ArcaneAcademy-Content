@@ -456,13 +456,13 @@
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-idle-animated.svg",
-      "sha256": "2d2c9a0b7a33682168744ed2551b3640bf9d10c51b5ae22ef7d9e4cfc22bc338",
-      "bytes": 199995
+      "sha256": "803eb4dfd28866fc150e189ab2a289e0d13e9e8427b6245554b6807b08073547",
+      "bytes": 307776
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-idle.svg",
-      "sha256": "456fdcba2aaac51386c11d05353e83f6c3cfa2fcb3813bbcffe86c6ea7a17f4a",
-      "bytes": 177507
+      "sha256": "c9114d6624ace1b04dc67f047521cc3819eed17acd6606727a02d4bc8ef9bcce",
+      "bytes": 287309
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-portrait.svg",
@@ -531,38 +531,38 @@
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-attack-right.png",
-      "sha256": "b3e09b7743be5d1da0e1f57c847bdc3ce0dded27896ff10f73803c99925ec0ef",
-      "bytes": 118217
+      "sha256": "993b36cd6685f78461fefc1a60ec4014508877ac7707668cf6f2de4176888ef7",
+      "bytes": 113882
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-defeat-right.png",
-      "sha256": "7ea2e22ed6b13c0d0c18b610b8cf864b5a7781acb44ee610f11c1dc26a7917f3",
-      "bytes": 118942
+      "sha256": "526d1b34b1528140766febf69ba15e342952a1a7f9b0248b6934e349844e231d",
+      "bytes": 120208
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-hit-right.png",
-      "sha256": "30646a62afbab7f83a52a8d5766dab8dcf55bfa7c0db2b0e20c8c4277a7aa164",
-      "bytes": 118593
+      "sha256": "a794bdc53a65534bbc64731c6c661bdc9b8a10d325fbc179d828b454fc17cb30",
+      "bytes": 113911
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-idle-right.png",
-      "sha256": "cfaa68ebeaafaffe0bfe3afcbd9bb5504bf957f2b5480790980d50758dabade1",
-      "bytes": 102628
+      "sha256": "18d663e6cdef417feb0b33e03a3d02bf353cf4f68e6edfbd1bc2d272ef43705a",
+      "bytes": 108546
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-move-right.png",
-      "sha256": "0847bfdb7c4139139394c5f14173f74279b6fee1a8cb584d0f8c59da89fa192b",
-      "bytes": 126054
+      "sha256": "43325cecb532414eb319101e55caef8d99ab6827f6589e76dda2d59e08cfaa5e",
+      "bytes": 113596
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-skill-right.png",
-      "sha256": "6d8e96b9d4c5dcaa297063d3eb8d861d8f319c36f96dfe63c0bf476ff877abce",
-      "bytes": 120127
+      "sha256": "cdda7d17243cad4187e94e704d30cba97ef13dade503fa49162e412dfa680056",
+      "bytes": 113021
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-ultimate-right.png",
-      "sha256": "598c00586994d3fdac38f2240fd2effcba3c07944c7214bc59478e07a9e73613",
-      "bytes": 115185
+      "sha256": "b353f3afef5d2de3e6842f44c1da86d5a9c5a48e0c815f1fb087d14e263e2b06",
+      "bytes": 119727
     },
     {
       "path": "final-assets/battle/characters/dusk/dusk-attack-right.webp",
@@ -601,43 +601,43 @@
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-attack-right.webp",
-      "sha256": "31eadd8b7568dd6f471340ee605db7b11028aa09d1985b2c26e2d5ff38724770",
-      "bytes": 97460
+      "sha256": "a9f5005d119eeb84162b960865e814e187f5cfb8fe3adaafb8f15c7f151ea2ab",
+      "bytes": 42530
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-defeat-right.webp",
-      "sha256": "375ef140cd2648232675f0cf98a6aaa619d4d7a950d237f6a2c562f5f595b70c",
-      "bytes": 69928
+      "sha256": "e80eb842344bac973b9b2176d6717806a8957676b4b05d81ea4fdaaa89f144a8",
+      "bytes": 37382
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-hit-right.webp",
-      "sha256": "886ae56a44319b76b167787fcced517c6c94689c2db13371bf88429b9f1b40fd",
-      "bytes": 76832
+      "sha256": "f98c69a53a1accd5f7b0d1aa7a3eb0c5b5c07111f3a77d441b0bef21ba51305f",
+      "bytes": 48188
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-idle-right.webp",
-      "sha256": "c758b7e850372baf9ae15220a22c266c8ffbf7114ec40e492f662b2b1b89f580",
-      "bytes": 86250
+      "sha256": "69517a26dbd79175d9ec988c27fc4c0c937d37d902dfc34ddfc3d7acbef05911",
+      "bytes": 45568
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-move-right.webp",
-      "sha256": "967a78d337b681e152bfe8d01453170bfb01b31649ad81b416ec8ae51c6f0cca",
-      "bytes": 85210
+      "sha256": "c7e03c6e7b1d4b68e5658d612452fd1b46bae5c6dbdbcb4bd222a2896079dac1",
+      "bytes": 41666
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-skill-right.webp",
-      "sha256": "62c470abc9d647d53bb429d2c1ac26f3873990ae5798dfe69de200202263e59b",
-      "bytes": 89744
+      "sha256": "2e8b481546e1021b99ae805758bc3b652529823b8f998ccceb82212e546de0e4",
+      "bytes": 41482
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/frost-warden-kael-ultimate-right.webp",
-      "sha256": "3a8217272f3e1a4e79acb5d76c6032dbd758f96ad661239f109d3d727ff9778e",
-      "bytes": 98228
+      "sha256": "b21fe2d61f36987db4de975a784ffe143f3305804eba7d1afaa33a64f37796e9",
+      "bytes": 42154
     },
     {
       "path": "final-assets/battle/characters/frost-warden-kael/kael-actions.webp",
-      "sha256": "611e2bb1cfe1db456c4a905b9724ea2a6b40b6835fd6ad3183878c8ea19c8c5f",
-      "bytes": 528740
+      "sha256": "f18557e2ca80b05a02de617a3f41ce71172e9c132bbc029b783f169f16853bbd",
+      "bytes": 887982
     },
     {
       "path": "final-assets/battle/characters/lumen-solis/lumen-solis-attack-right.webp",
@@ -916,8 +916,8 @@
     },
     {
       "path": "final-assets/battle/deck-portraits/frost-warden-kael.webp",
-      "sha256": "72cee0eb2f820a33c3ba7980d652f99121551010c041ad7745da9b243d18b50e",
-      "bytes": 18390
+      "sha256": "156de2fcc9132f47ee27b995205ff9252ba1d4a806d806a75a02fc8811d6a0aa",
+      "bytes": 20754
     },
     {
       "path": "final-assets/battle/deck-portraits/lumen-solis.webp",
@@ -1861,13 +1861,13 @@
     },
     {
       "path": "final-assets/trainees/cinder-vale-card.webp",
-      "sha256": "cdfb8708a51e0670000f9c25309a8974beeaaca308b6ce8ec158e32a18a94094",
-      "bytes": 24328
+      "sha256": "651ac96315ae023d141b12997d0ed7100c80303d3fbf8b541ef6c5b8bdfadee7",
+      "bytes": 23134
     },
     {
       "path": "final-assets/trainees/cinder-vale-portrait.jpg",
-      "sha256": "85fdbcaec332df276c56c501bca3d39fa9e32b8e1c88c9a3db424a7c5d741d93",
-      "bytes": 791187
+      "sha256": "c86bc1894f1f17d622f6f9adf4df8ce052e56efbc82131533dcf276a22990a88",
+      "bytes": 125584
     },
     {
       "path": "final-assets/trainees/cinder-vale-showcase.webp",
@@ -1896,8 +1896,8 @@
     },
     {
       "path": "final-assets/trainees/frost-warden-kael-card.webp",
-      "sha256": "3a226e8d4502b2b894173e8615abb2e8d34dabc50a598a6ddb0502a784ca90be",
-      "bytes": 15512
+      "sha256": "72060061915c58f5ceabbbfa7c80b586946e54b7695f1e3bb5df0f2b575e2499",
+      "bytes": 53412
     },
     {
       "path": "final-assets/trainees/lumen-solis-card.webp",
@@ -2146,8 +2146,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "7a3f2f113077565e8bcccc65435886cace475d26f4a30daf0adf1aaf91c1d829",
-      "bytes": 179820
+      "sha256": "c2caf0d29dadb653c0ed8bba9e01bfb0d39b5a9712b0b393225adc22d401cf49",
+      "bytes": 179994
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2181,8 +2181,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "11876aa2b403031cf2ef5a1d77d54bca1d31f966d676da25b7377cab3f13d2cc",
-      "bytes": 450688
+      "sha256": "80028296058b681444ee82ee89d96165bcc56f623b9f99c88c98ae102dcb6e66",
+      "bytes": 560209
     },
     {
       "path": "src/battle/stage1-rig-view.js",
@@ -2320,6 +2320,6 @@
       "bytes": 401994
     }
   ],
-  "version": 253,
-  "label": "Cinder and Forest Scout 20% slower - republished"
+  "version": 254,
+  "label": "Cinder Vale and Frost Warden Kael redesigns"
 }
