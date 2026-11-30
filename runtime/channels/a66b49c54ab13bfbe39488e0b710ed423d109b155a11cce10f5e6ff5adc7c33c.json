@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 248,
-  "label": "Tavian and Violet Stalker preview entrance pace",
+  "version": 249,
+  "label": "Venom Weaver joins Forest Gate",
   "entry": "index.html",
   "files": [
     {
@@ -435,6 +435,26 @@
       "path": "final-assets/audio/scout-surge.mp3",
       "sha256": "69f05e3dd36be8742acd3936e0dcba968e4c82a9d877cb7a4e1d53a0b1bb14d6",
       "bytes": 15508
+    },
+    {
+      "path": "final-assets/audio/venom-bite.ogg",
+      "sha256": "e04581de18d142494deb9fc5af6f35cf30fe3292dd44be2f2ef55d23e8b97af0",
+      "bytes": 4677
+    },
+    {
+      "path": "final-assets/audio/venom-burst.ogg",
+      "sha256": "bb049742b13b695794d67c845fea21c00dcf1618401e1e5cd8e3beb528306ce9",
+      "bytes": 6820
+    },
+    {
+      "path": "final-assets/audio/venom-defeat.ogg",
+      "sha256": "228cc855e8c35b689c8006dc27215f100b907c0984bb5301979390e93dd1cab0",
+      "bytes": 6364
+    },
+    {
+      "path": "final-assets/audio/venom-silk.ogg",
+      "sha256": "d26cf65e455910afd65ebb54ceed0f65000a970f835aeaba3ff5a561a58ace08",
+      "bytes": 5697
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-idle-animated.svg",
@@ -1267,6 +1287,96 @@
       "bytes": 12944
     },
     {
+      "path": "final-assets/battle/venom-weaver/body.webp",
+      "sha256": "33014cb83265bf598184e1f770cf6d90099732a8b3c0a2237b1f4ecd3124a035",
+      "bytes": 125282
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-0-lower.webp",
+      "sha256": "af855ca10f1a631a1af66023199dddeb9458c7d72fedecf0d1ce29af707fff08",
+      "bytes": 4238
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-0-upper.webp",
+      "sha256": "2031b9ee7b9d589ebabee0a7d3c32dda047276511f0aa81e6c95cfd4a01808cd",
+      "bytes": 2878
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-1-lower.webp",
+      "sha256": "6d87fb222e3159b8647de15db504539ebdea94b3416d363c7a58066a6888aec6",
+      "bytes": 21750
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-1-upper.webp",
+      "sha256": "7b4c8f9b0e458b1fdb1a89e8eb586174d15df1e938c807efbce2e2b98691ea16",
+      "bytes": 4534
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-2-lower.webp",
+      "sha256": "3552295b67d86fcc6c2d693e41d66344d7bde66e9d3df29924459087c180ad6e",
+      "bytes": 9168
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-2-upper.webp",
+      "sha256": "288242bd5334b8b233ed33003ad5593999910202bf24bb9e7f3db694ba4c1744",
+      "bytes": 4424
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-3-lower.webp",
+      "sha256": "08140c1b73e2f901b5a29953a4e9a37a8c4a03bd761cb9cf0683a412104f2774",
+      "bytes": 5566
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-3-upper.webp",
+      "sha256": "d49e9f25fc6c67f9e88e7cfe3189e00911d18d31f4d83cc81a1434c4b960e4b6",
+      "bytes": 5238
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-4-lower.webp",
+      "sha256": "6f097380cb3eda289d1ca23cdea7b76572e5ea552138499713a1340fff43b884",
+      "bytes": 19658
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-4-upper.webp",
+      "sha256": "be7302faa45725a444e68fcae1e16dad5e8deba0e2928d19c0744caa664cabb9",
+      "bytes": 5124
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-5-lower.webp",
+      "sha256": "7fd3be6855e9b57614c84e8544a30a125162038e1ff5081ac9dca3e85799b772",
+      "bytes": 22458
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-5-upper.webp",
+      "sha256": "03cbe17a50cdc0a9f8a533ae9859070007d1081a7363ccbade39b663da9b1e69",
+      "bytes": 3206
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-6-lower.webp",
+      "sha256": "43835d12dcf9b9b58240f94c3f98a0153c0679b9a989f72324e6165c98ca7713",
+      "bytes": 24664
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-6-upper.webp",
+      "sha256": "9edcb52fa97cb944f92432a1bc4e49189e8c5b7478f0a17c3f355be7b3512e6e",
+      "bytes": 4496
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-7-lower.webp",
+      "sha256": "ad1cb19d84395ddfef402d26c043e39af450bf9d1f8cc0e0b1bd7bbd8f99c950",
+      "bytes": 19988
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/leg-7-upper.webp",
+      "sha256": "f7cf53722dd6ae4bdcbd755bacc4e449aaef19881503351e8def87daf56e8046",
+      "bytes": 2536
+    },
+    {
+      "path": "final-assets/battle/venom-weaver/portrait.webp",
+      "sha256": "b058dab4c3121442241e3d98e502c53f82d924aa0296f1a6bfada207dc962caa",
+      "bytes": 234908
+    },
+    {
       "path": "final-assets/currencies/lesson-scrolls.webp",
       "sha256": "c2cfc707c3687b9f1d930697196347212654e98f5dc2b6e0a723c039153aeef7",
       "bytes": 6844
@@ -2003,8 +2113,8 @@
     },
     {
       "path": "src/battle/approved-character-art.js",
-      "sha256": "c59355d6b08d7aad01b324f7964bf52aab9d863fe4a2d0cecea19542a86ad255",
-      "bytes": 1163
+      "sha256": "106174faff50c4eebeda7d025f2bd88ae546479a98e3eedc88fe92cb78b58e78",
+      "bytes": 1379
     },
     {
       "path": "src/battle/briar-guard-battle-rig.js",
@@ -2038,8 +2148,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "90b8df3d72bb1df74e51af000d75f82c683ac4b4a502aed2990fac64da36464d",
-      "bytes": 176165
+      "sha256": "ac7cb7a5d6bb9565b87e181b08f89be35fa76c0c2745a4e6a133aca7a3f9369b",
+      "bytes": 179318
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2058,8 +2168,8 @@
     },
     {
       "path": "src/battle/roster-preview-effects.js",
-      "sha256": "e49b67f663805e55b22cf71453a16fc889ba5bb34f4a35c61e6dd63378d03f96",
-      "bytes": 21394
+      "sha256": "d221f29bebde2fe45218c61875686001061d1815655188c65db0a3d8110198cb",
+      "bytes": 21556
     },
     {
       "path": "src/battle/stage1-animation-player.js",
@@ -2073,8 +2183,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "32d0e6aa97973cc9acc6c20fecb2fb1bf2ae9d42a9e8fdabef0890375136759f",
-      "bytes": 449787
+      "sha256": "46eb37f1de8719f0fb3361fc3cc170827003b5617dde865685e538e4ab4bfc10",
+      "bytes": 449975
     },
     {
       "path": "src/battle/stage1-rig-view.js",
@@ -2095,6 +2205,11 @@
       "path": "src/battle/tavian-violet-effects.js",
       "sha256": "2d3300f939eb5572a2ba133121b18c9333853788303b322c3e223dbe763045e8",
       "bytes": 25356
+    },
+    {
+      "path": "src/battle/venom-weaver-rig.js",
+      "sha256": "a9a4074cb9192fe3eaef6478cf92ac85082ccf5583805c0c82443dcec7d9e407",
+      "bytes": 5562
     },
     {
       "path": "src/battle/vfx/CharacterRig.js",
@@ -2123,8 +2238,8 @@
     },
     {
       "path": "src/game/archive.js",
-      "sha256": "12faf6b02494fa844016d969d75d2ec871b655289f409e2da1dec4140ea1722d",
-      "bytes": 5373
+      "sha256": "eb3a31c9b359ca11d690a51fdd873d4efa3277b9b3e309b0dfb58892b792f93c",
+      "bytes": 5626
     },
     {
       "path": "src/game/campaign-balance.js",
@@ -2138,13 +2253,13 @@
     },
     {
       "path": "src/game/data.js",
-      "sha256": "086b8fdae7be64fb3d9b4d29223278d0cbc6c917d5ef8e4e088f657a7cb3d179",
-      "bytes": 42378
+      "sha256": "6c5a9a14b74dacd03e387bea4b45f0810a75c6e4454629ce8297983fc287f97b",
+      "bytes": 42932
     },
     {
       "path": "src/game/enemy-balance.js",
-      "sha256": "3d6fb8aa4ab97435bfd3f5c6e5b415a62fcb69a6ca32fa7dbceb34ac46696b16",
-      "bytes": 59908
+      "sha256": "da04f8fb5b2e73f02df56adf2483cbd8775c193711e23e40ac34d64a0b823aeb",
+      "bytes": 59986
     },
     {
       "path": "src/game/equipment-acquisition.js",
@@ -2163,8 +2278,8 @@
     },
     {
       "path": "src/game/game.js",
-      "bytes": 92968,
-      "sha256": "4773702a014106a9fe691a8f2053a8ce60dc4d4b4abe614c8700ad986343b2b2"
+      "sha256": "80db267b5724a4905bffb4f3c3910474ced7b960618ee2c49a8b38fb29e659b9",
+      "bytes": 93987
     },
     {
       "path": "src/game/recurring-quests.js",
@@ -2178,8 +2293,8 @@
     },
     {
       "path": "src/platform/game-audio.js",
-      "sha256": "fbe82efb56fbfdcb0867b3cca70d15683272b7a965f51adcdc1b506de6f7cd0f",
-      "bytes": 15678
+      "sha256": "e6e3305eb2b8425c937b9315040f171e0ecd5d8bf19eaccf432f633e6a52c317",
+      "bytes": 15695
     },
     {
       "path": "src/platform/game-settings.js",
