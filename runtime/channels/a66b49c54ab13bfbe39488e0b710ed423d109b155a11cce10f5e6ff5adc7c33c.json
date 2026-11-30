@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 251,
-  "label": "Cinder and Forest Scout run speed matched to Tavian",
+  "version": 252,
+  "label": "Cinder and Forest Scout run 20% slower",
   "entry": "index.html",
   "files": [
     {
@@ -2183,8 +2183,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "0cf0724ab16a9e939b6a9552a30c9928bdf15d912d97c3c846cc3bfbf9a071b3",
-      "bytes": 450457
+      "sha256": "11876aa2b403031cf2ef5a1d77d54bca1d31f966d676da25b7377cab3f13d2cc",
+      "bytes": 450688
     },
     {
       "path": "src/battle/stage1-rig-view.js",
