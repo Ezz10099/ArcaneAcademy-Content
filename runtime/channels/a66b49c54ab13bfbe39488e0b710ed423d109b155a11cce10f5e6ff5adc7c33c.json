@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 247,
-  "label": "Tavian and Violet Stalker battle animations",
+  "version": 248,
+  "label": "Tavian and Violet Stalker preview entrance pace",
   "entry": "index.html",
   "files": [
     {
@@ -2038,8 +2038,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "b874bd5821e584fcd03a050439490487c40c9054565c5c21adbc969ca7cb8b3c",
-      "bytes": 175348
+      "sha256": "90b8df3d72bb1df74e51af000d75f82c683ac4b4a502aed2990fac64da36464d",
+      "bytes": 176165
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2088,8 +2088,8 @@
     },
     {
       "path": "src/battle/tavian-battle-rig.js",
-      "sha256": "2fca317cfaea537c7370c711fb7c6eb43bf422a7963c88bd849a595bd26ddfad",
-      "bytes": 77140
+      "sha256": "301b24ab7d1248fbb5c209022d7ecb0da847b442e0cc762c5f9744270e0ff190",
+      "bytes": 77253
     },
     {
       "path": "src/battle/tavian-violet-effects.js",
@@ -2108,8 +2108,8 @@
     },
     {
       "path": "src/battle/violet-stalker-battle-rig.js",
-      "sha256": "a66ea40905da2eebb38ddb4b5105261293f90d647707764a12047dd7b5240332",
-      "bytes": 68815
+      "sha256": "0be305a171546b683ae3ae67e361c857bbd73e4dbe364d26afdec4e0c04fad09",
+      "bytes": 68928
     },
     {
       "path": "src/battle/wild-magic-echo-preview-rig.js",
