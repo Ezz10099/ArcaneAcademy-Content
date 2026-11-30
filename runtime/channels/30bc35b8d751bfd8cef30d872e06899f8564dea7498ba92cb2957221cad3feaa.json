@@ -1870,6 +1870,11 @@
       "bytes": 125584
     },
     {
+      "path": "final-assets/trainees/cinder-vale-reference-showcase.webp",
+      "sha256": "1404c7d42dc25652fa0293462b7c121ce7e9be5f16d844f9c45e92735172fd81",
+      "bytes": 154712
+    },
+    {
       "path": "final-assets/trainees/cinder-vale-showcase.webp",
       "sha256": "8bae4b2b45068c38c6dd690a6a9f1c9290c2772e5773dae3a6f489b682876cd3",
       "bytes": 98502
@@ -1898,6 +1903,11 @@
       "path": "final-assets/trainees/frost-warden-kael-card.webp",
       "sha256": "72060061915c58f5ceabbbfa7c80b586946e54b7695f1e3bb5df0f2b575e2499",
       "bytes": 53412
+    },
+    {
+      "path": "final-assets/trainees/frost-warden-kael-reference-showcase.webp",
+      "sha256": "7876305ddd68ff5ee12adea90a304e558ba9dc4318a6c8f9db08e7f4b073a11d",
+      "bytes": 152644
     },
     {
       "path": "final-assets/trainees/lumen-solis-card.webp",
@@ -2071,8 +2081,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "dd662b9774e07df82880194cb53501b8b6308d34fe2dd357ccaa17c56c1969fa",
-      "bytes": 172177
+      "sha256": "936099c4a3ace1dc91f2e675f717819d189d9a1e9c262437847575d34a049cbb",
+      "bytes": 172265
     },
     {
       "path": "manifest.webmanifest",
@@ -2316,10 +2326,10 @@
     },
     {
       "path": "style.css",
-      "sha256": "782d65fe361ea281ae4a8d6e1007e382b155f2771a91c69d6fabad47ab26a048",
-      "bytes": 402511
+      "sha256": "c3748ed9acc2e4a1db679e7cf6de504e1e871770c2be3004dcd790c37961c5df",
+      "bytes": 402167
     }
   ],
-  "version": 255,
-  "label": "Larger Cinder Vale and Frost Warden Kael showcases"
+  "version": 256,
+  "label": "Original Cinder Vale and Frost Warden Kael poses"
 }
