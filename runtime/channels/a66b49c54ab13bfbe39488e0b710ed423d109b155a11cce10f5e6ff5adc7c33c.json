@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 244,
-  "label": "Pyreth, Varkai, Dusk and Wild Magic Echo battle rigs",
+  "version": 245,
+  "label": "Combatants enter directly into attack range",
   "entry": "index.html",
   "files": [
     {
@@ -1963,8 +1963,8 @@
     },
     {
       "path": "main.js",
-      "bytes": 169146,
-      "sha256": "c9a925b199fd5eb5d84572765a1726fabc45919e10d946b922e39d2f0f277bd1"
+      "sha256": "dd662b9774e07df82880194cb53501b8b6308d34fe2dd357ccaa17c56c1969fa",
+      "bytes": 172177
     },
     {
       "path": "manifest.webmanifest",
@@ -2033,8 +2033,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "2133b21e5c0e5612e6884f9eb75ff1032b27c359cc8b42b01892bb53213a4983",
-      "bytes": 168645
+      "sha256": "c864f5ee97336cad60ebeb96fb88507a57cf07d58b156238f6938c2fed19e891",
+      "bytes": 173605
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2183,8 +2183,8 @@
     },
     {
       "path": "style.css",
-      "bytes": 401915,
-      "sha256": "364695a6bdbd550d52ccaa4ea4eea65fac9891e3bfe45b07f0178f8e63f877ac"
+      "sha256": "d95bf7b71064f38aa9a37bb832f6cdb0ab77f3931c55d03cae706cfaf6d3f7c1",
+      "bytes": 401994
     }
   ]
 }
