@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "a66b49c54ab13bfbe39488e0b710ed423d109b155a11cce10f5e6ff5adc7c33c",
-  "version": 243,
-  "label": "Yassa frost effects and Briar Guard shield ram",
+  "version": 244,
+  "label": "Pyreth, Varkai, Dusk and Wild Magic Echo battle rigs",
   "entry": "index.html",
   "files": [
     {
@@ -2012,19 +2012,49 @@
       "sha256": "c6e579fe5e87d52ed6c72247bd76cdce2fe6ef89deaca1276a09c8f3433f1469"
     },
     {
+      "path": "src/battle/denmother-varkai-preview-rig.js",
+      "sha256": "d4ac752dde34214f72a0841dee933c1257d8207d3d6f47caeb17a661443a9975",
+      "bytes": 309880
+    },
+    {
+      "path": "src/battle/dusk-echo-effects.js",
+      "sha256": "5d2ec31909d7427e6528c4c6fcf0a4d4839721c8498749ff0a8b1fc520cfd2c9",
+      "bytes": 18063
+    },
+    {
+      "path": "src/battle/dusk-preview-rig.js",
+      "sha256": "99f7c07d8fd339b74843e8b22614447a4311a57441bd26096d433e8a768f851b",
+      "bytes": 175529
+    },
+    {
       "path": "src/battle/location-battle-art.js",
       "sha256": "9f2c45963a233173a08dd4b5c2c6e3e06ad2dbed691496c637179dbdba1f6f33",
       "bytes": 2578
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "9b987af673cb6eaa0fd82ad5ff4c52da1fd716f0cb9b9cf5bf95572863bc813c",
-      "bytes": 164020
+      "sha256": "2133b21e5c0e5612e6884f9eb75ff1032b27c359cc8b42b01892bb53213a4983",
+      "bytes": 168645
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
       "sha256": "c3b6e90b97f9a94244e98968b82d9c16680a9bdf54ae5c017f8493c7ff127e6a",
       "bytes": 11500
+    },
+    {
+      "path": "src/battle/pyreth-preview-rig.js",
+      "sha256": "dea3667dff6e329e04824d9cef13511dcd679a24ae50f18cdfd6d7a7e8707677",
+      "bytes": 227615
+    },
+    {
+      "path": "src/battle/pyreth-varkai-effects.js",
+      "sha256": "391ccaf76fc9834b4d6df2b8603cc94faa7bbfd9a7364b08ffef73ac49d09538",
+      "bytes": 26581
+    },
+    {
+      "path": "src/battle/roster-preview-effects.js",
+      "sha256": "7e4018150f03ca2911d9ac9678744571f8977b7f0f9fc15028791ccd5d13c0b7",
+      "bytes": 18015
     },
     {
       "path": "src/battle/stage1-animation-player.js",
@@ -2038,13 +2068,13 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "bytes": 448423,
-      "sha256": "760f0f56163c1a843ec44f06888a4ee86acd75dcb434bda7cc5faad7a40807de"
+      "sha256": "73f3c1c13d7be772c6c092414a2e5b1837d46581c77fe8808cf453af52178e58",
+      "bytes": 449250
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "6682e6ce176d63ea4b42c54429a09a4fb49351b28f1458f9cdedc312739eac6c",
-      "bytes": 6090
+      "sha256": "b246b098ef0f4fab6b0901c783c2e0d05e2a8e7dd64e8e8ae1ba6e0d0183477e",
+      "bytes": 9235
     },
     {
       "path": "src/battle/stage2-rig-vfx.js",
@@ -2060,6 +2090,11 @@
       "path": "src/battle/vfx/MeleeRun.js",
       "sha256": "5e3ad6d3a9797b10b57e815ea19252454a8a8ae6211e70eb991a46793d9c80d2",
       "bytes": 12084
+    },
+    {
+      "path": "src/battle/wild-magic-echo-preview-rig.js",
+      "sha256": "8c59bb1da526a7a4b0936ef1909a765d6656f4e484cc6e2a51c693233eda66f0",
+      "bytes": 128686
     },
     {
       "path": "src/battle/yssa-battle-rig.js",
