@@ -2146,8 +2146,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "ac7cb7a5d6bb9565b87e181b08f89be35fa76c0c2745a4e6a133aca7a3f9369b",
-      "bytes": 179318
+      "sha256": "7a3f2f113077565e8bcccc65435886cace475d26f4a30daf0adf1aaf91c1d829",
+      "bytes": 179820
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2196,8 +2196,8 @@
     },
     {
       "path": "src/battle/tavian-battle-rig.js",
-      "sha256": "301b24ab7d1248fbb5c209022d7ecb0da847b442e0cc762c5f9744270e0ff190",
-      "bytes": 77253
+      "sha256": "42e09b816c28de570a49cb8bace05115499b05182c4493a0f8ef2090c57e68fc",
+      "bytes": 77397
     },
     {
       "path": "src/battle/tavian-violet-effects.js",
@@ -2221,8 +2221,8 @@
     },
     {
       "path": "src/battle/violet-stalker-battle-rig.js",
-      "sha256": "0be305a171546b683ae3ae67e361c857bbd73e4dbe364d26afdec4e0c04fad09",
-      "bytes": 68928
+      "sha256": "3c0d003231797962a8cbf7e4fa34d90e92ba9780d2115e25f65d2e9c9be7fd2b",
+      "bytes": 69072
     },
     {
       "path": "src/battle/wild-magic-echo-preview-rig.js",
@@ -2320,6 +2320,6 @@
       "bytes": 401994
     }
   ],
-  "version": 249,
-  "label": "Venom Weaver joins Forest Gate"
+  "version": 250,
+  "label": "Tavian and Violet Stalker slower run timing"
 }
