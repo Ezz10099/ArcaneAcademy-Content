@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light">
+<title>Arcane Academy • Forest Gate Battle Lab</title>
+<style>
+:root{color-scheme:only light;--ink:#ecedda;--gold:#edc37e;font:15px system-ui,sans-serif;color:var(--ink);background:transparent}
+*{box-sizing:border-box}
+html,body,main{width:100%;height:100%;margin:0;overflow:hidden}
+main{position:relative}
+button{background:#232c24;border:1px solid #424a3b;color:var(--ink);border-radius:9px;touch-action:manipulation;cursor:pointer}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+button:active{transform:translateY(1px)}
+#lab-toggle{position:absolute;right:max(10px, env(safe-area-inset-right));top:max(8px, env(safe-area-inset-top));z-index:2;min-width:75px;min-height:44px;color:#ffe1aa;background:#27251ae8;border-color:#a98755}
+#lab-panel{position:absolute;z-index:3;right:10px;top:112px;width:min(350px, calc(100% - 20px));background:#17211bef;border:1px solid #a98755;border-radius:11px;box-shadow:0 7px 25px #0008;padding:7px;max-height:min(48vh,360px);max-height:min(48dvh,360px);display:flex;flex-direction:column;gap:4px}
+#lab-panel[hidden]{display:none}#lab-drag{touch-action:none;cursor:grab;user-select:none;min-height:36px;flex:none;display:flex;align-items:center;justify-content:space-between;gap:4px;letter-spacing:.11em;color:#edc37e;font-weight:700;font-size:.67rem;padding:0 4px}
+#lab-drag .drag-symbol{font-size:1rem}#lab-fold{min-height:35px;min-width:42px;cursor:pointer;letter-spacing:0}
+#lab-scroll{overflow:auto;overscroll-behavior:contain;}
+#lab-panel .controls,#lab-panel .scene,#lab-panel .tabs{margin:4px 0}#lab-panel .sheet{padding:5px}
+#lab-panel button{min-height:40px}#lab-panel .ability button{min-height:48px}#lab-panel .groupname{margin:6px 0 4px}
+
+#lab-panel{width:min(540px,calc(100% - 12px));right:6px;padding:2px 5px;gap:0}
+#lab-drag{min-height:44px;gap:6px;letter-spacing:0}
+#lab-drag>span{flex:1;align-self:stretch;display:flex;align-items:center;gap:4px}
+#lab-drag select,#lab-panel button{min-height:44px;min-width:44px;font:600 12px system-ui;padding:0 6px}
+#lab-drag select{background:#232c24;color:var(--ink);border:1px solid #424a3b;border-radius:6px}
+#lab-scroll{display:flex;align-items:center;overflow-x:auto;padding-bottom:2px}
+#lab-scroll .controls,#lab-scroll .scene,#lab-scroll .grid,#lab-scroll .tabs{display:flex;gap:3px;margin:0}
+#lab-scroll button{white-space:nowrap;background:linear-gradient(transparent 4px,#283327 4px,#283327 calc(100% - 4px),transparent calc(100% - 4px));border:0}
+#lab-scroll button[aria-pressed=true]{color:#ffe1aa;text-decoration:underline}
+#lab-scroll small,#lab-scroll .fine,#lab-scroll .groupname{display:none}
+#lab-scroll .sheet{border:0;padding:0}
+#lab-panel[data-group=settings] :is(.tabs,.sheet,.scene),
+#lab-panel[data-group=scenes] :is(.tabs,.sheet,.controls),
+#lab-panel:is([data-group=abilities],[data-group=clips]) :is(.controls,.scene),
+#lab-panel[data-group=abilities] .grid:not(.ability),
+#lab-panel[data-group=clips] .ability{display:none}
+</style></head>
+<body><main>
+<button id="lab-toggle" type="button" aria-expanded="false" aria-controls="lab-panel">Lab tools</button>
+<section id="lab-panel" aria-label="Battle Lab controls" data-group="settings" hidden>
+<div id="lab-drag" title="Drag to move" aria-label="Drag to move the lab toolbar"><span><span class="drag-symbol" aria-hidden="true">⠿</span> Lab</span><button id="duel" type="button">Restart duel</button><select id="group" aria-label="Tool group"><option value="settings">Settings</option><option value="scenes">Scenes</option><option value="abilities">Abilities</option><option value="clips">Clips</option></select><button id="lab-fold" type="button" aria-label="Hide lab toolbar">Hide</button></div>
+<div id="lab-scroll">
+<div class="controls"><button id="speed" type="button">Speed · 1×</button><button id="effects" aria-pressed="true" type="button">VFX · On</button><button id="sound" aria-pressed="true" type="button">SFX · On</button><button id="reset" type="button">Reset</button></div>
+<div class="scene"><button id="entry" type="button"><b>Entrance</b><small>Run → strike</small></button><button id="replay" type="button"><b>Replay</b></button><button id="walk" type="button"><b>Walk loop</b><small>Both fighters</small></button><button id="run" type="button"><b>Run loop</b><small>Both fighters</small></button></div>
+<div class="tabs"><button id="cinder" aria-pressed="true" type="button">Cinder Vale</button><button id="forestScout" aria-pressed="false" type="button">Forest Scout</button></div>
+<section id="sheet" class="sheet" aria-label="Fighter animation controls"></section>
+
+</div></section>
+</main><script>
+const clamp=(n,min,max)=>Math.max(min,Math.min(n,max));
+const $=id=>document.getElementById(id);
+const send=(lab,value)=>parent.postMessage({lab,value},'*');
+let fighter=0;
+const clips={idle:'Idle',walk:'Walk',move:'Run',hit:'Hit reaction',stun:'Stunned',knockdown:'Knockdown',getup:'Recovery',defeat:'Defeated'};
+function sheet(){
+  $('cinder').setAttribute('aria-pressed',String(fighter===0));
+  $('forestScout').setAttribute('aria-pressed',String(fighter===1));
+  const abilities=fighter?['Scout Strike','Scout Assault','Scout Surge']:['Ember Punch','Heated Guard','Blazing Charge'];
+  const buttons=(entries)=>entries.map(([key,label])=>'<button type="button" data-clip="'+key+'">'+label+'</button>').join('');
+  $('sheet').innerHTML='<div class="grid ability">'+buttons(['attack','skill','ultimate'].map((key,i)=>[key,abilities[i]]))+'</div><div class="grid">'+buttons(Object.entries(clips))+'</div>';
+}
+$('cinder').onclick=()=>{fighter=0;sheet();};
+$('forestScout').onclick=()=>{fighter=1;sheet();};
+$('sheet').onclick=e=>{const key=e.target.closest('[data-clip]')?.dataset.clip;if(key)send('clip',{fighter,key});};
+for(const key of ['entry','reset','walk','run','replay'])$(key).onclick=()=>send(key);
+let speed=1;
+$('speed').onclick=()=>{speed=speed===1?.5:1;$('speed').textContent='Speed · '+(speed===1?'1×':'½×');send('speed',speed);};
+for(const [key,label] of [['effects','VFX'],['sound','SFX']]){
+  $(key).onclick=()=>{const enabled=$(key).getAttribute('aria-pressed')!=='true';$(key).setAttribute('aria-pressed',String(enabled));$(key).textContent=label+' · '+(enabled?'On':'Off');send(key,enabled);};
+}
+window.addEventListener('message',event=>{
+  if(event.source!==parent||event.data?.lab!=='deckInset')return;
+  document.documentElement.style.setProperty('--deck-inset',event.data.inset+'px');
+  keepPanelInView();
+});
+const labPanel=$('lab-panel'),handle=$('lab-drag'),toggle=$('lab-toggle');let drag=null;
+function showLab(open){labPanel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open)keepPanelInView();}
+function keepPanelInView(x,y){
+ if(labPanel.hidden)return;
+ const box=labPanel.getBoundingClientRect();
+ const left=clamp(x??box.left,4,Math.max(4,window.innerWidth-box.width-4));
+ const top=clamp(y??box.top,4,Math.max(4,window.innerHeight-box.height-4-(parseFloat(document.documentElement.style.getPropertyValue('--deck-inset'))||0)));
+ labPanel.style.left=left+'px';labPanel.style.top=top+'px';labPanel.style.right='auto';
+}
+$('group').onchange=e=>{labPanel.dataset.group=e.target.value;$('lab-scroll').scrollLeft=0;keepPanelInView();};
+$('duel').onclick=()=>send('restart');
+toggle.onclick=()=>showLab(labPanel.hidden);
+$('lab-fold').onclick=()=>{showLab(false);toggle.focus({preventScroll:true});};
+handle.addEventListener('pointerdown',e=>{
+ if(e.target.closest('button,select')||!e.isPrimary||e.button!==0)return;
+ const box=labPanel.getBoundingClientRect();
+ drag={id:e.pointerId,dx:e.clientX-box.left,dy:e.clientY-box.top};handle.setPointerCapture(e.pointerId);
+});
+handle.addEventListener('pointermove',e=>{if(drag?.id===e.pointerId)keepPanelInView(e.clientX-drag.dx,e.clientY-drag.dy);});
+for(const name of ['pointerup','pointercancel','lostpointercapture']){
+ handle.addEventListener(name,e=>{if(drag?.id===e.pointerId)drag=null;});
+}
+window.addEventListener('resize',()=>keepPanelInView());
+sheet();
+</script></body></html>

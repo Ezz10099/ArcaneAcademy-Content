@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 262,
-  "label": "Cinder Vale Battle Lab artwork only",
+  "version": 263,
+  "label": "Forest Gate Battle Lab shared battle presentation",
   "entry": "index.html",
   "files": [
     {
@@ -2083,8 +2083,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "96df8e0c064745604d070c164d7dbb224c3db5be6cad88fd12c4686f937815b1",
-      "bytes": 173043
+      "sha256": "ad857065a17562485dd652d99460e77654a8e9bf12a05145bff6dc77af2f02d5",
+      "bytes": 173185
     },
     {
       "path": "manifest.webmanifest",
@@ -2153,13 +2153,13 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "46e2ef912b4390b0a5a2f01761026da28772c6d796e09f5f56e26440007d81e0",
-      "bytes": 5695
+      "sha256": "fbb56530d700935f7cbf2c77f69956149875feb467d52422fa5679a8864cd511",
+      "bytes": 10263
     },
     {
       "path": "src/battle/lab/forest-gate.html",
-      "sha256": "a6557fd474b05247855705d2a865fa042a20e777fa7f876176f9f8cda071328d",
-      "bytes": 976766
+      "sha256": "3af2e0b3c2942059f4a8325074151d0a699e887b87080c22817229cfd4fcb35e",
+      "bytes": 8207
     },
     {
       "path": "src/battle/location-battle-art.js",
@@ -2168,8 +2168,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "c2caf0d29dadb653c0ed8bba9e01bfb0d39b5a9712b0b393225adc22d401cf49",
-      "bytes": 179994
+      "sha256": "404015f21495c037cafbf054fc4637b3391082b4240176aa1dcbef12155b0395",
+      "bytes": 180804
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2338,8 +2338,8 @@
     },
     {
       "path": "style.css",
-      "sha256": "d826fc2fe6236c8220a1f8fffd6b0d84ec4a8e7a6a42288f77eec6907f6e930a",
-      "bytes": 402484
+      "sha256": "acc4235ac649833215c2e580aef9d0b83a2bfd9fd02c6e5710182be095bde9c6",
+      "bytes": 402563
     }
   ]
 }
