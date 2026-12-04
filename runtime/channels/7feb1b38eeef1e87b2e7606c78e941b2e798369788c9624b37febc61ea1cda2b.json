@@ -2,6 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
+  "version": 258,
+  "label": "Forest Gate Battle Lab",
   "entry": "index.html",
   "files": [
     {
@@ -56,28 +58,28 @@
     },
     {
       "path": "final-assets/academy/cinder-directional.webp",
-      "bytes": 8986,
-      "sha256": "4bd95b42f47a4fe0bb219dc2e2682a940bf9f599f2b0b205ecfe8ecdfe2a0464"
+      "sha256": "4bd95b42f47a4fe0bb219dc2e2682a940bf9f599f2b0b205ecfe8ecdfe2a0464",
+      "bytes": 8986
     },
     {
       "path": "final-assets/academy/cinder-motion-v2.webp",
-      "bytes": 144306,
-      "sha256": "d34c9214ff40446b01f3e3836a2d6657d7a5b38281538a61874c0388e1392725"
+      "sha256": "d34c9214ff40446b01f3e3836a2d6657d7a5b38281538a61874c0388e1392725",
+      "bytes": 144306
     },
     {
       "path": "final-assets/academy/cinder-motion-v3.webp",
-      "bytes": 291440,
-      "sha256": "edc0bf9677ee44c4126e4810bb0a0854e48e1008204599a23926c152e084f322"
+      "sha256": "edc0bf9677ee44c4126e4810bb0a0854e48e1008204599a23926c152e084f322",
+      "bytes": 291440
     },
     {
       "path": "final-assets/academy/cinder-special-motion.webp",
-      "bytes": 436150,
-      "sha256": "bd9903d98d95141bba7fab1a8a809cd413a2ddd714ae6a476954b3b32cced8d8"
+      "sha256": "bd9903d98d95141bba7fab1a8a809cd413a2ddd714ae6a476954b3b32cced8d8",
+      "bytes": 436150
     },
     {
       "path": "final-assets/academy/cinder-walk.webp",
-      "bytes": 122804,
-      "sha256": "c7ac8da5ce5e581431167790c74b391929c48ca91fb34fbfdedf22e18a5e12a2"
+      "sha256": "c7ac8da5ce5e581431167790c74b391929c48ca91fb34fbfdedf22e18a5e12a2",
+      "bytes": 122804
     },
     {
       "path": "final-assets/academy/daylight-campus.webp",
@@ -106,8 +108,8 @@
     },
     {
       "path": "final-assets/academy/sera-cutout.webp",
-      "bytes": 11096,
-      "sha256": "1d05c38d1cbe990d061e394c5f551dc667c25fdda7a0845ab272942fa71f0e3a"
+      "sha256": "1d05c38d1cbe990d061e394c5f551dc667c25fdda7a0845ab272942fa71f0e3a",
+      "bytes": 11096
     },
     {
       "path": "final-assets/academy/sera-walk.webp",
@@ -526,8 +528,8 @@
     },
     {
       "path": "final-assets/battle/characters/archmage-eloris/archmage-eloris-idle-right.webp",
-      "bytes": 35082,
-      "sha256": "5fa375ae7353c2e22d1cb5b8a9ef1da7ba38d4ba94d2699886a2af26c167e3ae"
+      "sha256": "5fa375ae7353c2e22d1cb5b8a9ef1da7ba38d4ba94d2699886a2af26c167e3ae",
+      "bytes": 35082
     },
     {
       "path": "final-assets/battle/characters/cinder-vale/cinder-vale-attack-right.png",
@@ -676,8 +678,8 @@
     },
     {
       "path": "final-assets/battle/characters/neris-rimeweave/neris-rimeweave-idle-right.webp",
-      "bytes": 17798,
-      "sha256": "0f0f4b935ea1322d05ea34514172c73ea8b7ff468c5c4534f204dfc3884781f1"
+      "sha256": "0f0f4b935ea1322d05ea34514172c73ea8b7ff468c5c4534f204dfc3884781f1",
+      "bytes": 17798
     },
     {
       "path": "final-assets/battle/characters/pyreth-the-branded/pyreth-the-branded-attack-right.webp",
@@ -786,8 +788,8 @@
     },
     {
       "path": "final-assets/battle/characters/tavian-emberstep/tavian-emberstep-idle-right.webp",
-      "bytes": 19588,
-      "sha256": "a4d243a8787ac2220b729c41ad2ec47f69ccd921aa8566e4cf76739ee82d57c6"
+      "sha256": "a4d243a8787ac2220b729c41ad2ec47f69ccd921aa8566e4cf76739ee82d57c6",
+      "bytes": 19588
     },
     {
       "path": "final-assets/battle/characters/yssa-driftborn/yssa-driftborn-attack-right.webp",
@@ -901,8 +903,8 @@
     },
     {
       "path": "final-assets/battle/deck-portraits/archmage-eloris.webp",
-      "bytes": 33606,
-      "sha256": "54c58de5c2229b72448ab86da4e716b3f544f7f51ca3b1916a916e8b631ffd03"
+      "sha256": "54c58de5c2229b72448ab86da4e716b3f544f7f51ca3b1916a916e8b631ffd03",
+      "bytes": 33606
     },
     {
       "path": "final-assets/battle/deck-portraits/cinder-vale.webp",
@@ -926,8 +928,8 @@
     },
     {
       "path": "final-assets/battle/deck-portraits/neris-rimeweave.webp",
-      "bytes": 17000,
-      "sha256": "fd8f1564e5b045238377642b8b14f793fdf3b60362fef7042e87f3620959a309"
+      "sha256": "fd8f1564e5b045238377642b8b14f793fdf3b60362fef7042e87f3620959a309",
+      "bytes": 17000
     },
     {
       "path": "final-assets/battle/deck-portraits/pyreth-the-branded.webp",
@@ -946,8 +948,8 @@
     },
     {
       "path": "final-assets/battle/deck-portraits/tavian-emberstep.webp",
-      "bytes": 18674,
-      "sha256": "7c6bd896d32f4b7e405a767946b34fd5502b4d56e887d0828d44dd31c93b39ff"
+      "sha256": "7c6bd896d32f4b7e405a767946b34fd5502b4d56e887d0828d44dd31c93b39ff",
+      "bytes": 18674
     },
     {
       "path": "final-assets/battle/deck-portraits/yssa-driftborn.webp",
@@ -1716,13 +1718,13 @@
     },
     {
       "path": "final-assets/summon/recruitment-divider.webp",
-      "bytes": 14050,
-      "sha256": "8f0b5b13c2ee67c2be0f45a4e62a034cf041de24f62a202fd540e8fe6e6cb31d"
+      "sha256": "8f0b5b13c2ee67c2be0f45a4e62a034cf041de24f62a202fd540e8fe6e6cb31d",
+      "bytes": 14050
     },
     {
       "path": "final-assets/summon/recruitment-hall.webp",
-      "bytes": 123290,
-      "sha256": "b9744030dc50d5007437f6993d79c20f532b09128868f617f818190efd6bf0cf"
+      "sha256": "b9744030dc50d5007437f6993d79c20f532b09128868f617f818190efd6bf0cf",
+      "bytes": 123290
     },
     {
       "path": "final-assets/summon/ritual-chamber.svg",
@@ -2071,8 +2073,8 @@
     },
     {
       "path": "forest-gate-map.js",
-      "bytes": 7644,
-      "sha256": "528b0650ed029897e76060034f79009a2841e602ac5283c42a05cca4b44aeb4d"
+      "sha256": "528b0650ed029897e76060034f79009a2841e602ac5283c42a05cca4b44aeb4d",
+      "bytes": 7644
     },
     {
       "path": "index.html",
@@ -2081,8 +2083,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "936099c4a3ace1dc91f2e675f717819d189d9a1e9c262437847575d34a049cbb",
-      "bytes": 172265
+      "sha256": "1f538e18f89a34518e8390c08c286c5b4aee853737736f3147e56bcd68dab980",
+      "bytes": 172777
     },
     {
       "path": "manifest.webmanifest",
@@ -2101,8 +2103,8 @@
     },
     {
       "path": "src/animation/campus-walker.js",
-      "bytes": 21197,
-      "sha256": "03187065065b0384518f35988bacc33722296ef548752d9e934153deab2e268c"
+      "sha256": "03187065065b0384518f35988bacc33722296ef548752d9e934153deab2e268c",
+      "bytes": 21197
     },
     {
       "path": "src/animation/cinder-frames.js",
@@ -2111,13 +2113,13 @@
     },
     {
       "path": "src/animation/cutout-rig.js",
-      "bytes": 5101,
-      "sha256": "cf47204ba0be5397be46062d935d3739b5b91cd55d972d6fb0efc67ff9472d10"
+      "sha256": "cf47204ba0be5397be46062d935d3739b5b91cd55d972d6fb0efc67ff9472d10",
+      "bytes": 5101
     },
     {
       "path": "src/animation/idle-showcase.js",
-      "bytes": 4254,
-      "sha256": "2795705ece3b21125fc191760497da2dcec83cfbb1f26dbad4a6e5d600d4a3f8"
+      "sha256": "2795705ece3b21125fc191760497da2dcec83cfbb1f26dbad4a6e5d600d4a3f8",
+      "bytes": 4254
     },
     {
       "path": "src/battle/approved-character-art.js",
@@ -2126,8 +2128,8 @@
     },
     {
       "path": "src/battle/briar-guard-battle-rig.js",
-      "bytes": 392923,
-      "sha256": "c6e579fe5e87d52ed6c72247bd76cdce2fe6ef89deaca1276a09c8f3433f1469"
+      "sha256": "c6e579fe5e87d52ed6c72247bd76cdce2fe6ef89deaca1276a09c8f3433f1469",
+      "bytes": 392923
     },
     {
       "path": "src/battle/denmother-varkai-preview-rig.js",
@@ -2148,6 +2150,16 @@
       "path": "src/battle/dusk-preview-rig.js",
       "sha256": "99f7c07d8fd339b74843e8b22614447a4311a57441bd26096d433e8a768f851b",
       "bytes": 175529
+    },
+    {
+      "path": "src/battle/forest-gate-battle-lab.js",
+      "sha256": "43d2e9f827ab134bb932dce84a98d5bedb16b87c7014a0ea9b41a20144402f8c",
+      "bytes": 2149
+    },
+    {
+      "path": "src/battle/lab/forest-gate.html",
+      "sha256": "3f53fe2d2c195a08a09cac172fa63a968830059fc7d23c25fb2e58db707f3430",
+      "bytes": 973259
     },
     {
       "path": "src/battle/location-battle-art.js",
@@ -2186,8 +2198,8 @@
     },
     {
       "path": "src/battle/stage1-rig-core.js",
-      "bytes": 5531,
-      "sha256": "9c628cb742fc0c86191823553c4dfc453e34f27668e2ab82e9e9f01dcfe47c06"
+      "sha256": "9c628cb742fc0c86191823553c4dfc453e34f27668e2ab82e9e9f01dcfe47c06",
+      "bytes": 5531
     },
     {
       "path": "src/battle/stage1-rig-data.js",
@@ -2241,8 +2253,8 @@
     },
     {
       "path": "src/battle/yssa-battle-rig.js",
-      "bytes": 315471,
-      "sha256": "0ac733022c079d7e59dbd3fcfcb9cc3f1997f61a630d0cd2289ad411b3258518"
+      "sha256": "0ac733022c079d7e59dbd3fcfcb9cc3f1997f61a630d0cd2289ad411b3258518",
+      "bytes": 315471
     },
     {
       "path": "src/game/archive.js",
@@ -2306,8 +2318,8 @@
     },
     {
       "path": "src/platform/game-settings.js",
-      "bytes": 19749,
-      "sha256": "66c5aeaaeeaf0c736121617b86d0f57e4b98b374b0576888c7e9b2b3d38b4d53"
+      "sha256": "66c5aeaaeeaf0c736121617b86d0f57e4b98b374b0576888c7e9b2b3d38b4d53",
+      "bytes": 19749
     },
     {
       "path": "src/platform/persistent-storage.js",
@@ -2329,7 +2341,5 @@
       "sha256": "c33988e3649c59737079bffdd748b90171a3ac987b71ee08876777db544bf685",
       "bytes": 402352
     }
-  ],
-  "version": 257,
-  "label": "Slightly taller Cinder Vale showcase"
+  ]
 }
