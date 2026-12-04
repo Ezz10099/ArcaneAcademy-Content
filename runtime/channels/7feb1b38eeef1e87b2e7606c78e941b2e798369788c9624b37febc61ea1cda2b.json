@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 264,
-  "label": "Forest Gate Battle Lab startup and recovery",
+  "version": 265,
+  "label": "Forest Gate Battle Lab grounded stun reactions",
   "entry": "index.html",
   "files": [
     {
@@ -2153,8 +2153,8 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "269c855029849483fb5410d2ca33d584e017af0b14401a5791b7ba47be5972cc",
-      "bytes": 18892
+      "sha256": "ba247ccdb0a68cd6625ee2830b6369612a0fc07f9fb77dab1c2bc590994ea4fc",
+      "bytes": 18907
     },
     {
       "path": "src/battle/lab/forest-gate.html",
@@ -2168,8 +2168,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "404015f21495c037cafbf054fc4637b3391082b4240176aa1dcbef12155b0395",
-      "bytes": 180804
+      "sha256": "9c06f55cade7e4d7e8568c47e557a85cb8f3abbcc98bc13bf27f30c90e27cd49",
+      "bytes": 181638
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2198,8 +2198,8 @@
     },
     {
       "path": "src/battle/stage1-rig-core.js",
-      "sha256": "9c628cb742fc0c86191823553c4dfc453e34f27668e2ab82e9e9f01dcfe47c06",
-      "bytes": 5531
+      "sha256": "e8415910c22a37597010cd5503bd3a06b8f45e9dfae0dd93aca2a1fa8fc6f078",
+      "bytes": 5538
     },
     {
       "path": "src/battle/stage1-rig-data.js",
@@ -2208,8 +2208,8 @@
     },
     {
       "path": "src/battle/stage1-rig-view.js",
-      "sha256": "0d516844ff98433d52de8566f74fbcb7f9f25b5710c81b539583f32caf50acb4",
-      "bytes": 9448
+      "sha256": "cde8925f7db122af433d80058ffdeca9ce074ec5a8fb2454bf15f79f39e97dd5",
+      "bytes": 12824
     },
     {
       "path": "src/battle/stage2-rig-vfx.js",
