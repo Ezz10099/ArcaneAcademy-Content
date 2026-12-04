@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 260,
-  "label": "Forest Gate Battle Lab portrait layout",
+  "version": 261,
+  "label": "Forest Gate Battle Lab render optimization",
   "entry": "index.html",
   "files": [
     {
@@ -2158,8 +2158,8 @@
     },
     {
       "path": "src/battle/lab/forest-gate.html",
-      "sha256": "5df83e22e71b338eeef103d191c0fa5db0eb3d766a5512086ac68b0beebdb2ff",
-      "bytes": 976796
+      "sha256": "a6557fd474b05247855705d2a865fa042a20e777fa7f876176f9f8cda071328d",
+      "bytes": 976766
     },
     {
       "path": "src/battle/location-battle-art.js",
