@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 263,
-  "label": "Forest Gate Battle Lab shared battle presentation",
+  "version": 264,
+  "label": "Forest Gate Battle Lab startup and recovery",
   "entry": "index.html",
   "files": [
     {
@@ -2153,8 +2153,8 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "fbb56530d700935f7cbf2c77f69956149875feb467d52422fa5679a8864cd511",
-      "bytes": 10263
+      "sha256": "269c855029849483fb5410d2ca33d584e017af0b14401a5791b7ba47be5972cc",
+      "bytes": 18892
     },
     {
       "path": "src/battle/lab/forest-gate.html",
@@ -2338,8 +2338,8 @@
     },
     {
       "path": "style.css",
-      "sha256": "acc4235ac649833215c2e580aef9d0b83a2bfd9fd02c6e5710182be095bde9c6",
-      "bytes": 402563
+      "sha256": "71eb79617d856d3728a231f7768105538b8fc23738ba9046843fc2f7d8715984",
+      "bytes": 402934
     }
   ]
 }
