@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 261,
-  "label": "Forest Gate Battle Lab render optimization",
+  "version": 262,
+  "label": "Cinder Vale Battle Lab artwork only",
   "entry": "index.html",
   "files": [
     {
@@ -458,13 +458,13 @@
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-idle-animated.svg",
-      "sha256": "803eb4dfd28866fc150e189ab2a289e0d13e9e8427b6245554b6807b08073547",
-      "bytes": 307776
+      "sha256": "9d7e1101e104e9dab8d747fcb07a4fa69768662f69337bc2ec7a57af6c2e625a",
+      "bytes": 200954
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-idle.svg",
-      "sha256": "c9114d6624ace1b04dc67f047521cc3819eed17acd6606727a02d4bc8ef9bcce",
-      "bytes": 287309
+      "sha256": "2433f911522c72565644dfb9ecedfea1329de6bdb48d5a54de89310ce0ddadc5",
+      "bytes": 177157
     },
     {
       "path": "final-assets/battle/approved-rigs/cinder-vale-portrait.svg",
@@ -1868,13 +1868,13 @@
     },
     {
       "path": "final-assets/trainees/cinder-vale-portrait.jpg",
-      "sha256": "c86bc1894f1f17d622f6f9adf4df8ce052e56efbc82131533dcf276a22990a88",
-      "bytes": 125584
+      "sha256": "dda5f4e44a75de9cbcfdeb1a4f2efe96d62c41fe803d69554f54bfc6969518c0",
+      "bytes": 77798
     },
     {
       "path": "final-assets/trainees/cinder-vale-reference-showcase.webp",
-      "sha256": "1404c7d42dc25652fa0293462b7c121ce7e9be5f16d844f9c45e92735172fd81",
-      "bytes": 154712
+      "sha256": "3bc79974c566a47c6e76ea8e1427adb5eb36597b967adcc854cfd7eccd4f7c79",
+      "bytes": 233296
     },
     {
       "path": "final-assets/trainees/cinder-vale-showcase.webp",
@@ -2203,8 +2203,8 @@
     },
     {
       "path": "src/battle/stage1-rig-data.js",
-      "sha256": "80028296058b681444ee82ee89d96165bcc56f623b9f99c88c98ae102dcb6e66",
-      "bytes": 560209
+      "sha256": "11876aa2b403031cf2ef5a1d77d54bca1d31f966d676da25b7377cab3f13d2cc",
+      "bytes": 450688
     },
     {
       "path": "src/battle/stage1-rig-view.js",
