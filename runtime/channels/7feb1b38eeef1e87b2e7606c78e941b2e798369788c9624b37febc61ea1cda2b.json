@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 258,
-  "label": "Forest Gate Battle Lab",
+  "version": 259,
+  "label": "Forest Gate live duel and portrait deck",
   "entry": "index.html",
   "files": [
     {
@@ -2083,8 +2083,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "1f538e18f89a34518e8390c08c286c5b4aee853737736f3147e56bcd68dab980",
-      "bytes": 172777
+      "sha256": "a479c3e453e3b8760ededd3524e33394935accbbbfc9b667515505c355029639",
+      "bytes": 172962
     },
     {
       "path": "manifest.webmanifest",
@@ -2153,13 +2153,13 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "43d2e9f827ab134bb932dce84a98d5bedb16b87c7014a0ea9b41a20144402f8c",
-      "bytes": 2149
+      "sha256": "d3f68942a0eb4d804a6615a0162abca1fbbcf30e0afdff0edf35295ceb9f5665",
+      "bytes": 4960
     },
     {
       "path": "src/battle/lab/forest-gate.html",
-      "sha256": "3f53fe2d2c195a08a09cac172fa63a968830059fc7d23c25fb2e58db707f3430",
-      "bytes": 973259
+      "sha256": "ae216ef36d493f68cccb210900a3de5770b36be1d808b0263f05bb8cfa0e9f29",
+      "bytes": 976484
     },
     {
       "path": "src/battle/location-battle-art.js",
@@ -2338,8 +2338,8 @@
     },
     {
       "path": "style.css",
-      "sha256": "c33988e3649c59737079bffdd748b90171a3ac987b71ee08876777db544bf685",
-      "bytes": 402352
+      "sha256": "2d08a760c5b2752bcb84edd518d6434fe2a0548fe9d9fe157e85e863c3f55f65",
+      "bytes": 402813
     }
   ]
 }
