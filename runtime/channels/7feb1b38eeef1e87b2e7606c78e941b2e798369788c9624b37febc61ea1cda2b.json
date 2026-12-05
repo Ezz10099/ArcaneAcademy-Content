@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 265,
-  "label": "Forest Gate Battle Lab grounded stun reactions",
+  "version": 266,
+  "label": "Forest Gate Battle Lab stun comparison",
   "entry": "index.html",
   "files": [
     {
@@ -2153,8 +2153,8 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "ba247ccdb0a68cd6625ee2830b6369612a0fc07f9fb77dab1c2bc590994ea4fc",
-      "bytes": 18907
+      "sha256": "998fcb25505433cfc3ad44c160cff661cbd4f2fcc0bfd928e3c2567b6660b8f5",
+      "bytes": 20348
     },
     {
       "path": "src/battle/lab/forest-gate.html",
@@ -2168,8 +2168,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "9c06f55cade7e4d7e8568c47e557a85cb8f3abbcc98bc13bf27f30c90e27cd49",
-      "bytes": 181638
+      "sha256": "0bd0e66429d2549b277c2984c99199e325c08bf0a74ec4e0630028788e34f687",
+      "bytes": 184788
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
