@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 267,
-  "label": "Forest Gate Battle Lab stun stars",
+  "version": 268,
+  "label": "Battle Lab Stunned clip with stars",
   "entry": "index.html",
   "files": [
     {
@@ -2158,8 +2158,8 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "506df8d28708e9a28a20fa4d90a9bb9e9f2e5edee569c0ac6b134e6020fbc8c8",
-      "bytes": 20350
+      "sha256": "33770079c43cbf32cb83f254741f18812e3db4b6b516629e86130e040801fc8b",
+      "bytes": 19231
     },
     {
       "path": "src/battle/lab/forest-gate.html",
