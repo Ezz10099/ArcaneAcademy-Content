@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 266,
-  "label": "Forest Gate Battle Lab stun comparison",
+  "version": 267,
+  "label": "Forest Gate Battle Lab stun stars",
   "entry": "index.html",
   "files": [
     {
@@ -980,6 +980,11 @@
       "path": "final-assets/battle/effects/healing-blossom.webp",
       "sha256": "f7e1b84dab60dbb50cfd3eeac9debd3858e112f94fd435d076da7d264e22ef62",
       "bytes": 3830
+    },
+    {
+      "path": "final-assets/battle/effects/lab-stun-stars.png",
+      "sha256": "34962aa6dcfdfff15b2b88f0c6af398c66bb11474e47c38e49845ebea3df7e1b",
+      "bytes": 127996
     },
     {
       "path": "final-assets/battle/effects/spell-bolt.webp",
@@ -2153,8 +2158,8 @@
     },
     {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "998fcb25505433cfc3ad44c160cff661cbd4f2fcc0bfd928e3c2567b6660b8f5",
-      "bytes": 20348
+      "sha256": "506df8d28708e9a28a20fa4d90a9bb9e9f2e5edee569c0ac6b134e6020fbc8c8",
+      "bytes": 20350
     },
     {
       "path": "src/battle/lab/forest-gate.html",
@@ -2168,8 +2173,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "0bd0e66429d2549b277c2984c99199e325c08bf0a74ec4e0630028788e34f687",
-      "bytes": 184788
+      "sha256": "68f33efa760345ca290f62ee105efe8184b1b736f54e5720e548e70da60d2753",
+      "bytes": 184952
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
