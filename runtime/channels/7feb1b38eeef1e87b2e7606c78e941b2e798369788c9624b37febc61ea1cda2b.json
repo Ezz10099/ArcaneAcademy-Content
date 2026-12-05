@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 269,
-  "label": "Forest Gate Battle Lab status effects",
+  "version": 270,
+  "label": "Forest Gate Battle Lab Eira animation pilot",
   "entry": "index.html",
   "files": [
     {
@@ -2167,9 +2167,19 @@
       "bytes": 175529
     },
     {
+      "path": "src/battle/eira-lab-art.js",
+      "sha256": "8eaab461334416511276ef6948d746d93abc4dc80a4197c4d9fbd9571bbf4b40",
+      "bytes": 387353
+    },
+    {
+      "path": "src/battle/eira-lab-trial.js",
+      "sha256": "7321b70607675525f34d40352f0e9c31293880dc5ea84c2ac4545238bb6d1189",
+      "bytes": 4721
+    },
+    {
       "path": "src/battle/forest-gate-battle-lab.js",
-      "sha256": "4383a79a8bf822cf69bdce0ac050d4a80f01d5aa968968b0c4b6286aeb5f4094",
-      "bytes": 20909
+      "sha256": "92056a674bc73df293c1bfdefae4eca34ee3f2fb8a53657fda47863b933292f3",
+      "bytes": 22471
     },
     {
       "path": "src/battle/lab/forest-gate.html",
@@ -2183,8 +2193,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "45b672a28a1521a4a0cfeb311c2adf82a0abb614f84dec91eadb0ca085ba3988",
-      "bytes": 187263
+      "sha256": "b69c7920efd3b1c809542e4a2d58a8f1705c04f440d7131de2b595516b55d684",
+      "bytes": 188887
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
