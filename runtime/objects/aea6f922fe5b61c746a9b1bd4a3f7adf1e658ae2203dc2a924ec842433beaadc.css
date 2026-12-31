@@ -1,0 +1,874 @@
+/* Forest Gate full-map Expedition layout.
+   Loaded after the shared Expedition/mobile layers and scoped to Forest Gate only. */
+
+.forest-gate-map-screen {
+  background: #020812;
+}
+
+.forest-gate-map-screen::before,
+.forest-map-background,
+.forest-map-effects,
+.forest-map-vignette,
+.forest-map-route {
+  position: absolute;
+  inset: 0 0 var(--trail-map-bottom);
+}
+
+.forest-gate-map-screen::before {
+  background: #020812 var(--forest-map-art) center / 100% 100% no-repeat;
+  filter: none;
+  transform: none;
+}
+
+.forest-gate-map-screen::after,
+.forest-gate-map-screen .location-background-shade {
+  display: none;
+}
+
+.forest-map-background {
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: calc(100% - var(--trail-map-bottom));
+  pointer-events: none;
+}
+
+.forest-map-effects {
+  z-index: 1;
+  overflow: hidden;
+  contain: layout paint style;
+  pointer-events: none;
+}
+
+.forest-map-mist {
+  position: absolute;
+  left: -35%;
+  width: 170%;
+  height: 24%;
+  opacity: 0.16;
+  background:
+    radial-gradient(ellipse at 18% 55%, rgba(177, 216, 224, 0.42) 0 10%, transparent 38%),
+    radial-gradient(ellipse at 52% 45%, rgba(145, 193, 207, 0.3) 0 12%, transparent 40%),
+    radial-gradient(ellipse at 84% 58%, rgba(184, 215, 219, 0.34) 0 9%, transparent 36%);
+  will-change: transform, opacity;
+}
+
+.forest-map-mist.mist-high {
+  top: 26%;
+  animation: forest-mist-drift-high 22s ease-in-out infinite alternate;
+}
+
+.forest-map-mist.mist-low {
+  top: 66%;
+  opacity: 0.2;
+  animation: forest-mist-drift-low 27s ease-in-out -9s infinite alternate;
+}
+
+.forest-map-firefly {
+  position: absolute;
+  top: var(--spark-y);
+  left: var(--spark-x);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #b9efff;
+  box-shadow: 0 0 4px 1px rgba(83, 197, 255, 0.9), 0 0 9px 3px rgba(38, 132, 221, 0.42);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: forest-firefly-drift var(--spark-duration) ease-in-out var(--spark-delay) infinite;
+}
+
+@keyframes forest-mist-drift-high {
+  from { transform: translate3d(-7%, 0, 0); opacity: 0.11; }
+  to { transform: translate3d(7%, 2%, 0); opacity: 0.2; }
+}
+
+@keyframes forest-mist-drift-low {
+  from { transform: translate3d(8%, 1%, 0); opacity: 0.12; }
+  to { transform: translate3d(-8%, -2%, 0); opacity: 0.23; }
+}
+
+@keyframes forest-firefly-drift {
+  0%, 12%, 100% { opacity: 0; transform: translate3d(0, 7px, 0) scale(0.7); }
+  28% { opacity: 0.95; }
+  55% { opacity: 0.3; transform: translate3d(var(--spark-drift-x), -7px, 0) scale(1.15); }
+  76% { opacity: 0.85; }
+  90% { opacity: 0; transform: translate3d(calc(0px - var(--spark-drift-x)), -15px, 0) scale(0.75); }
+}
+
+.forest-map-vignette {
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(#040b154d, transparent 22%, transparent 78%, #040b15 100%);
+}
+
+.forest-gate-map-screen .location-header {
+  top: calc((var(--shell-hud-top) + var(--shell-hud-height) + 19) * 1px);
+  max-width: calc(66% - 16px);
+}
+
+.forest-map-route {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.forest-map-stage {
+  --portal-width: clamp(52px, 14.8vw, 60px);
+  --plaque-offset: -.125; /* plaque centre, in portal widths from the foot line */
+  --portal-foot: 76.3%;
+  --label-room: 9px;
+  position: absolute;
+  top: var(--stage-y);
+  left: var(--stage-x);
+  display: block;
+  width: max(44px, var(--portal-width));
+  height: 56px;
+  padding: 0;
+  color: var(--ui-ivory);
+  background: none;
+  border: 0;
+  border-radius: 5px;
+  transform: translate(-50%, calc(-100% + var(--label-room)));
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.forest-map-stage.playable {
+  cursor: pointer;
+}
+
+.forest-map-stage:focus-visible {
+  outline: 1px solid #b7cbdb;
+  outline-offset: 2px;
+}
+
+.forest-map-stage.cleared:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.forest-map-stage.locked {
+  --portal-foot: 79%;
+  --plaque-offset: -.102;
+  cursor: default;
+}
+
+.forest-map-node-art {
+  position: absolute;
+  top: calc(100% - var(--label-room));
+  left: 50%;
+  display: block;
+  width: var(--portal-width);
+  aspect-ratio: 3 / 4;
+  isolation: isolate;
+  transform: translate(-50%, calc(0% - var(--portal-foot)));
+  pointer-events: none;
+}
+
+.forest-map-node-art::before {
+  position: absolute;
+  z-index: -1;
+  top: var(--portal-foot);
+  left: 50%;
+  width: 90%;
+  height: 16%;
+  background: radial-gradient(ellipse, #03070be0 12%, #050a1177 44%, transparent 72%);
+  content: "";
+  transform: translate(-50%, -47%);
+}
+
+.forest-map-stage.current .forest-map-node-art::before {
+  width: 100%;
+  height: 23%;
+  background:
+    radial-gradient(ellipse, #04090fd9 12%, transparent 56%),
+    radial-gradient(ellipse, #74a5cb54 34%, #375c7a31 53%, transparent 71%);
+}
+
+.forest-map-node-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: saturate(.72) brightness(.89);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.forest-map-stage.locked .forest-map-node-image {
+  filter: sepia(.12) hue-rotate(163deg) saturate(.78) contrast(.9) brightness(.94);
+}
+
+.forest-map-stage.current .forest-map-node-image {
+  filter: saturate(.82) brightness(1.14);
+}
+
+.forest-map-stage.playable:active .forest-map-node-image {
+  filter: saturate(.8) brightness(1.04);
+}
+
+.forest-map-cleared-mark {
+  position: absolute;
+  top: 44%;
+  left: 50%;
+  width: 33%;
+  height: auto;
+  transform: translate(-50%, -50%);
+  filter: saturate(.62) drop-shadow(0 1px 2px #000b);
+}
+
+.forest-map-stage-number {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% - var(--label-room) + var(--portal-width) * var(--plaque-offset));
+  left: 50%;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: calc(var(--portal-width) * .16);
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 0 1px 1px #000, 0 0 2px #000;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.forest-map-stage.cleared .forest-map-stage-number {
+  color: #ffd27a;
+}
+
+.forest-map-stage.current .forest-map-stage-number {
+  color: #ffe9a8;
+  text-shadow: 0 1px 2px #000, 0 0 4px #000, 0 0 7px #ffb52e;
+}
+
+.forest-map-stage.locked .forest-map-stage-number {
+  color: #b4bac4;
+}
+
+/* The gate is painted into the background, so its number stays a plain label. */
+.forest-map-stage.gate-landmark .forest-map-stage-number {
+  top: calc(100% - var(--label-room) - .27em);
+  left: 0;
+  width: 100%;
+  font-size: clamp(11px, 2.7vw, 13px);
+  text-shadow: 0 1px 2px #000, 0 0 4px #000, 0 0 6px #000;
+  transform: none;
+}
+
+.forest-map-stage.gate-landmark {
+  width: clamp(52px, 15%, 75px);
+  height: max(48px, 10%);
+}
+
+.gate-landmark.current::before {
+  position: absolute;
+  inset: 5% 13% 13%;
+  content: "";
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 60%, #82d6ffa3, transparent 70%);
+  animation: forest-gate-shimmer 3.6s ease-in-out infinite alternate;
+}
+
+.gate-landmark .forest-map-cleared-mark {
+  top: auto;
+  bottom: 9px;
+  width: 15px;
+  transform: translateX(-50%);
+}
+
+@keyframes forest-gate-shimmer {
+  from { opacity: 0.42; }
+  to { opacity: 0.9; }
+}
+
+/* Gold pulse on the current stage. */
+.forest-map-stage.current .forest-map-node-art::after {
+  position: absolute;
+  z-index: -1;
+  inset: 4% -30% 12%;
+  content: "";
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 55%, #ffe29ae6 0 18%, #ffc85a80 40%, transparent 68%);
+  animation: forest-current-pulse 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes forest-current-pulse {
+  from { opacity: .45; transform: scale(.88); }
+  to { opacity: 1; transform: scale(1.08); }
+}
+
+/* Ground the nodes in the painting: light spill, contact shadow, base haze. */
+.forest-map-spill {
+  --spill: 126, 188, 255; /* cool moonlight */
+  --spill-strength: .62;
+  --portal-width: clamp(52px, 14.8vw, 60px);
+  position: absolute;
+  top: var(--stage-y);
+  left: var(--stage-x);
+  width: calc(var(--portal-width) * 2.5);
+  height: calc(var(--portal-width) * 1.1);
+  border-radius: 50%;
+  background: radial-gradient(closest-side,
+    rgba(var(--spill), var(--spill-strength)),
+    rgba(var(--spill), calc(var(--spill-strength) * .45)) 55%,
+    transparent);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.forest-map-spill.locked { --spill-strength: .34; }
+.forest-map-spill.warm { --spill: 255, 176, 84; --spill-strength: .78; } /* beside the warm lantern */
+.forest-map-spill.warm.locked { --spill-strength: .6; }
+.forest-map-spill.current { --spill: 255, 206, 120; --spill-strength: .7; }
+
+.forest-map-stage:not(.gate-landmark)::after {
+  position: absolute;
+  left: 50%;
+  content: "";
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.forest-map-stage .forest-map-node-art::before,
+.forest-map-stage.current .forest-map-node-art::before {
+  top: calc(var(--portal-foot) + 1%);
+  left: 45%;
+  width: 150%;
+  height: 28%;
+  background: radial-gradient(closest-side, #01040af5 30%, #030912b0 56%, transparent);
+}
+
+.forest-map-stage:not(.gate-landmark)::after {
+  top: calc(100% - var(--label-room) - 3px);
+  width: calc(var(--portal-width) * 1.6);
+  height: calc(var(--portal-width) * .62);
+  background: radial-gradient(closest-side, rgba(116, 162, 208, .34), rgba(116, 162, 208, .15) 56%, transparent);
+}
+
+.forest-map-toast {
+  position: absolute;
+  right: 18px;
+  bottom: calc(var(--trail-map-bottom) + 62px);
+  left: 18px;
+  z-index: 20;
+  padding: 10px 14px;
+  color: #eadfc7;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  background: rgba(5, 12, 22, 0.94);
+  border: 1px solid rgba(215, 178, 96, 0.58);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.forest-map-toast.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.game-root:has(.forest-gate-map-screen) .activity-log {
+  display: none !important;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .forest-map-mist,
+  .gate-landmark.current::before,
+  .forest-map-stage.current .forest-map-node-art::after,
+  .forest-map-firefly { animation: none; }
+
+  .forest-map-mist { opacity: 0.1; }
+  .forest-map-firefly { display: none; }
+}
+
+/* Draw order follows the road: nearer stages sit in front. */
+.forest-map-stage:nth-of-type(1) { z-index: 10; }
+.forest-map-stage:nth-of-type(2) { z-index: 9; }
+.forest-map-stage:nth-of-type(3) { z-index: 8; }
+.forest-map-stage:nth-of-type(4) { z-index: 7; }
+.forest-map-stage:nth-of-type(5) { z-index: 6; }
+.forest-map-stage:nth-of-type(6) { z-index: 5; }
+.forest-map-stage:nth-of-type(7) { z-index: 4; }
+.forest-map-stage:nth-of-type(8) { z-index: 3; }
+.forest-map-stage:nth-of-type(9) { z-index: 2; }
+.forest-map-stage:nth-of-type(10) { z-index: 1; }
+
+/* The bridge lantern, cut from the painting, stands in front of stage 1-3.
+   The box is its place in the 864 x 1536 background. */
+.forest-map-lamp {
+  position: absolute;
+  top: 65.625%;
+  left: 55.6713%;
+  z-index: 8;
+  width: 7.8704%;
+  height: 7.4219%;
+  pointer-events: none;
+}
+
+/* Living scene. Only transform and opacity animate, so the phone's GPU does the
+   work and nothing is repainted each frame. */
+.forest-map-water {
+  position: absolute;
+  left: 6.829%;
+  top: 58.659%;
+  width: 92.593%;
+  height: 39.844%;
+  overflow: hidden;
+  opacity: .75;
+  -webkit-mask: url("./final-assets/expedition/location-backgrounds/forest-gate-water-mask.webp") 0 0 / 100% 100% no-repeat;
+  mask: url("./final-assets/expedition/location-backgrounds/forest-gate-water-mask.webp") 0 0 / 100% 100% no-repeat;
+}
+
+.forest-map-water i {
+  position: absolute;
+  inset: -160px;
+  transform: rotate(28deg);
+}
+
+.forest-map-water i::before {
+  position: absolute;
+  inset: -96px;
+  content: "";
+  background: url("./final-assets/expedition/location-backgrounds/forest-gate-water-glint.webp") 0 0 / 96px 96px;
+  will-change: transform;
+  animation: forest-water-flow 3.4s linear infinite;
+}
+
+@keyframes forest-water-flow {
+  to { transform: translate3d(96px, 0, 0); }
+}
+
+.forest-map-glow {
+  --glow: 92, 178, 255;
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(var(--glow), .75), rgba(var(--glow), .28) 45%, transparent);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  will-change: opacity;
+  animation: forest-glow 3.2s ease-in-out infinite alternate;
+}
+
+.forest-map-glow.warm {
+  --glow: 255, 170, 70;
+  animation-name: forest-flame;
+  animation-duration: 2.3s;
+}
+
+.forest-map-glow.lamp-glow {
+  top: 67.4%;
+  left: 59.7%;
+  z-index: 8;
+  width: 13%;
+}
+
+@keyframes forest-glow {
+  from { opacity: .25; }
+  to { opacity: 1; }
+}
+
+@keyframes forest-flame {
+  0% { opacity: .55; }
+  22% { opacity: .95; }
+  38% { opacity: .5; }
+  61% { opacity: 1; }
+  80% { opacity: .65; }
+  100% { opacity: .9; }
+}
+
+.forest-map-leaf {
+  position: absolute;
+  width: 7px;
+  height: 4px;
+  border-radius: 100% 0 100% 0;
+  background: #7fa04c;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: forest-leaf-fall linear infinite;
+}
+
+@keyframes forest-leaf-fall {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(0deg); }
+  10% { opacity: .85; }
+  35% { transform: translate3d(calc(var(--leaf-drift) * .55), 55px, 0) rotate(170deg); }
+  65% { transform: translate3d(calc(var(--leaf-drift) * .45), 115px, 0) rotate(260deg); }
+  85% { opacity: .7; }
+  100% { opacity: 0; transform: translate3d(var(--leaf-drift), 190px, 0) rotate(420deg); }
+}
+
+.forest-map-paused * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forest-map-water i::before,
+  .forest-map-glow { animation: none; }
+  .forest-map-leaf { display: none; }
+}
+
+/* The road wakes up: stages arrive one by one from the first to the gate. */
+.forest-map-stage {
+  animation: forest-node-in .42s cubic-bezier(.2, .8, .3, 1.3) backwards;
+}
+
+.forest-map-stage:nth-of-type(1) { animation-delay: 0ms; }
+.forest-map-stage:nth-of-type(2) { animation-delay: 55ms; }
+.forest-map-stage:nth-of-type(3) { animation-delay: 110ms; }
+.forest-map-stage:nth-of-type(4) { animation-delay: 165ms; }
+.forest-map-stage:nth-of-type(5) { animation-delay: 220ms; }
+.forest-map-stage:nth-of-type(6) { animation-delay: 275ms; }
+.forest-map-stage:nth-of-type(7) { animation-delay: 330ms; }
+.forest-map-stage:nth-of-type(8) { animation-delay: 385ms; }
+.forest-map-stage:nth-of-type(9) { animation-delay: 440ms; }
+.forest-map-stage:nth-of-type(10) { animation-delay: 495ms; }
+
+@keyframes forest-node-in {
+  from { opacity: 0; translate: 0 -10px; scale: .7; }
+}
+
+/* The current stage floats and sheds gold motes. */
+.forest-map-stage.current .forest-map-node-art {
+  animation: forest-node-bob 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes forest-node-bob {
+  to { translate: 0 -3px; }
+}
+
+.forest-map-motes i {
+  position: absolute;
+  bottom: 24%;
+  left: 24%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffe7a3;
+  box-shadow: 0 0 5px 1px #ffc85a;
+  opacity: 0;
+  animation: forest-mote 2.7s ease-out infinite;
+}
+
+.forest-map-motes i:nth-child(2) { left: 72%; animation-delay: .9s; }
+.forest-map-motes i:nth-child(3) { left: 50%; animation-delay: 1.8s; }
+
+@keyframes forest-mote {
+  0% { opacity: 0; transform: translate3d(0, 0, 0); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(3px, -46px, 0); }
+}
+
+/* Cleared marks glint now and then, one after another. */
+.forest-map-stage.cleared .forest-map-cleared-mark {
+  animation: forest-mark-glint 7s ease-in-out infinite;
+}
+
+.forest-map-stage.cleared:nth-of-type(2n) .forest-map-cleared-mark { animation-delay: .5s; }
+.forest-map-stage.cleared:nth-of-type(3n) .forest-map-cleared-mark { animation-delay: 1s; }
+
+@keyframes forest-mark-glint {
+  0%, 86%, 100% { scale: 1; }
+  92% { scale: 1.28; }
+}
+
+/* Begin breathes; everything you can press gives under the finger. */
+.game-root .forest-gate-map-screen .location-stage-actions button {
+  animation: forest-begin-breathe 2.4s ease-in-out infinite alternate;
+  transition: scale .1s ease-out;
+}
+
+@keyframes forest-begin-breathe {
+  to { transform: scale(1.025); }
+}
+
+.forest-map-node-art,
+.game-root .forest-gate-map-screen .forest-side button,
+.game-root:has(.forest-gate-map-screen) nav button {
+  transition: scale .1s ease-out;
+}
+
+.forest-map-stage.playable:active .forest-map-node-art,
+.game-root .forest-gate-map-screen .forest-side button:active,
+.game-root .forest-gate-map-screen .location-stage-actions button:active,
+.game-root:has(.forest-gate-map-screen) nav button:active {
+  scale: .91;
+}
+
+.forest-map-stage.locked:active .forest-map-node-art {
+  animation: forest-locked-shake .25s linear;
+}
+
+@keyframes forest-locked-shake {
+  25% { translate: -3px 0; }
+  75% { translate: 3px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forest-map-stage,
+  .forest-map-stage .forest-map-node-art,
+  .forest-map-stage .forest-map-cleared-mark,
+  .game-root .forest-gate-map-screen .location-stage-actions button { animation: none; }
+  .forest-map-motes { display: none; }
+}
+
+/* Compact Forest Gate screen: the painting first, controls at the edges. */
+.game-root:has(.forest-gate-map-screen) {
+  --shell-nav-height: 66 !important;
+}
+
+.game-root .forest-map-vignette {
+  background: linear-gradient(180deg, #040b1580, transparent 10%, transparent 88%, #040b1599);
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-top-hud {
+  top: max(8px, env(safe-area-inset-top, 0px));
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-player-cluster {
+  width: max-content;
+  grid-template-columns: 28px max-content;
+  gap: 6px;
+  height: 30px;
+}
+
+.game-root:has(.forest-gate-map-screen) :is(.shared-player-banner, .shared-avatar-frame, .shared-level-badge, .shared-academy-level) {
+  display: none;
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-avatar-wrap {
+  width: 28px;
+  height: 28px;
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-player-avatar {
+  inset: 0;
+  width: 28px;
+  height: 28px;
+  font-size: 0;
+  background: url("./final-assets/expedition/academy-master-portrait-v1.png") top / cover;
+  border: 1px solid #fbf4de99;
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-player-avatar > * {
+  display: none;
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-player-copy {
+  padding: 0;
+}
+
+.game-root:has(.forest-gate-map-screen) :is(.shared-player-name, .shared-player-power) {
+  margin: 0;
+  color: #fbf4de;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.game-root:has(.forest-gate-map-screen) .shared-player-power::before {
+  content: "Lv IV · ";
+}
+
+/* Plaque buttons: the art carries the icon and label; text stays for screen readers. */
+.game-root:has(.forest-gate-map-screen) :is(.content-updates-button, .audio-settings-button),
+.game-root .forest-gate-map-screen .forest-side button {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 0 !important;
+  background: var(--plaque) center / contain no-repeat !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 2px 4px #000c);
+}
+
+.game-root:has(.forest-gate-map-screen) :is(.content-updates-button, .audio-settings-button) {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top, 0px) + 6px) !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 60;
+}
+
+.game-root:has(.forest-gate-map-screen) .content-updates-button {
+  right: 56px !important;
+  --plaque: url("./final-assets/expedition/hud/updates.webp");
+}
+
+.game-root:has(.forest-gate-map-screen) .audio-settings-button {
+  right: 6px !important;
+  --plaque: url("./final-assets/expedition/hud/settings.webp");
+}
+
+.forest-side {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 92px);
+  left: 6px;
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.game-root .forest-gate-map-screen .forest-side button {
+  position: relative !important;
+  inset: auto !important;
+  flex: none;
+}
+
+.forest-side .acquisition-launch { --plaque: url("./final-assets/expedition/hud/loot.webp"); }
+.forest-side .quest-map-shortcut { --plaque: url("./final-assets/expedition/hud/quests.webp"); }
+.forest-side [data-action="open-chapter-map"] { --plaque: url("./final-assets/expedition/hud/map.webp"); }
+.forest-side [data-action="open-forest-gate-battle-lab"] { --plaque: url("./final-assets/expedition/hud/battle-lab.webp"); }
+.forest-side .quest-map-shortcut svg { display: none; }
+.game-root .forest-side button::before { content: none !important; }
+.forest-side button:not(.quest-map-shortcut)::after { content: none !important; }
+
+.forest-side-dev {
+  margin-top: 4px;
+  font: 8px/1 sans-serif;
+  color: #fbf4de;
+  text-shadow: 0 1px 2px #000;
+}
+
+/* Short screens: two columns, so the buttons stay clear of stage 1-7. */
+@media (max-height: 700px) {
+  .forest-side {
+    display: grid;
+    grid-template-columns: 44px 44px;
+  }
+
+  .forest-side-dev { display: none; }
+}
+
+/* The Android test-build tag would sit on Settings here. */
+body:has(.forest-gate-map-screen) > button[aria-label^="Android test build"] {
+  top: calc(env(safe-area-inset-top, 0px) + 6px) !important;
+  right: 104px !important;
+  left: auto !important;
+  font-size: 7px !important;
+}
+
+/* Title plate and cleared count. */
+.game-root .forest-gate-map-screen .location-header {
+  top: calc(env(safe-area-inset-top, 0px) + 50px);
+  left: 6px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  max-width: none;
+  min-height: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.game-root .forest-gate-map-screen .location-header h1 {
+  width: 175px;
+  height: 36px;
+  margin: 0;
+  overflow: hidden;
+  font-size: 0;
+  background: url("./final-assets/expedition/hud/forest-gate-title.webp") left center / contain no-repeat;
+  filter: drop-shadow(0 2px 4px #000c);
+}
+
+.game-root .forest-gate-map-screen .location-completion {
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 3px 7px;
+  font: 700 11px/1.2 Georgia, "Times New Roman", serif;
+  color: #ffd77a;
+  background: #07101de6;
+  border: 1px solid #a98b4e;
+  border-radius: 9px;
+}
+
+/* Begin Expedition stands alone. */
+.game-root .forest-gate-map-screen .location-stage-panel {
+  right: auto;
+  bottom: calc(var(--trail-map-bottom) + 6px);
+  left: 50%;
+  display: block;
+  width: 300px;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  transform: translateX(-50%);
+}
+
+.game-root .forest-gate-map-screen .location-stage-panel :is(h2, .location-stage-metrics) {
+  display: none;
+}
+
+.game-root .forest-gate-map-screen .location-stage-panel-copy,
+.game-root .forest-gate-map-screen .location-stage-actions {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.game-root .forest-gate-map-screen .location-stage-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 48px;
+  min-height: 48px;
+}
+
+.game-root .forest-gate-map-screen .location-stage-actions .challenge-button {
+  background-size: 310px 103px !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0 8px #ffc85a88) drop-shadow(0 3px 5px #000a);
+}
+
+.game-root .forest-gate-map-screen .location-stage-actions button::before,
+.game-root .forest-gate-map-screen .location-stage-actions button::after {
+  content: none !important;
+}
+
+.game-root .forest-gate-map-screen .location-stage-actions [data-view="HEROES"] {
+  font: 700 16px Georgia, "Times New Roman", serif;
+  color: #4a2a06;
+  text-shadow: 0 1px 0 #ffe9ad;
+  background: linear-gradient(#ffe39a, #e8a93a 60%, #c98a22);
+  border: 2px solid #7a5214;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px #fff0bd, 0 3px 6px #000a;
+}
+
+.game-root:has(.forest-gate-map-screen) .bottom-nav :is(.nav-button, .nav-glyph) {
+  height: 64px;
+  min-height: 0;
+}
+
+.game-root:has(.forest-gate-map-screen) .bottom-nav {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.game-root:has(.forest-gate-map-screen) .bottom-nav .nav-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  object-fit: contain;
+}
