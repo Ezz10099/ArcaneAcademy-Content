@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 273,
-  "label": "Forest Gate river current",
+  "version": 274,
+  "label": "Forest Gate expedition redesign",
   "entry": "index.html",
   "files": [
     {
@@ -1472,6 +1472,41 @@
       "bytes": 72712
     },
     {
+      "path": "final-assets/expedition/hud/battle-lab.webp",
+      "sha256": "921952a07530d66409d63d0a2b5ba5c12c44fcd543780c33f53d44fc2ca09a9b",
+      "bytes": 9004
+    },
+    {
+      "path": "final-assets/expedition/hud/forest-gate-title.webp",
+      "sha256": "f83c0b67a49f95cb2fc8e56ab64b1bc2ce48ef239d5be764f2dddad0bc23205d",
+      "bytes": 16640
+    },
+    {
+      "path": "final-assets/expedition/hud/loot.webp",
+      "sha256": "836e4e2ee7ecde6db8dd53c8c551d234f1b952eeb7a568c31ecb203933731c43",
+      "bytes": 8834
+    },
+    {
+      "path": "final-assets/expedition/hud/map.webp",
+      "sha256": "0ca98ef14cdbd2f00e4026763b9bf1bc4f2ce544975c2c690b276c35037d1810",
+      "bytes": 7620
+    },
+    {
+      "path": "final-assets/expedition/hud/quests.webp",
+      "sha256": "1046b80b80e22160872f48ab53c7ccc64f0c25b30c24b751e5168f6a46028a6f",
+      "bytes": 8854
+    },
+    {
+      "path": "final-assets/expedition/hud/settings.webp",
+      "sha256": "b25a41674fbd7ea2780bd913c45d3e5f0fe827023eb8d9657fe27d295c9f552f",
+      "bytes": 7756
+    },
+    {
+      "path": "final-assets/expedition/hud/updates.webp",
+      "sha256": "5820ea3c9558bbf05becdb5704541a4eec3325a86492d243b624238f4b720549",
+      "bytes": 8162
+    },
+    {
       "path": "final-assets/expedition/location-backgrounds/ancient-roots-route.webp",
       "sha256": "0e74e6d0f0e36e5ffc2e2461d8234f6d194ab7ead03161b1468ec59091ad8eb2",
       "bytes": 275118
@@ -2083,18 +2118,18 @@
     },
     {
       "path": "forest-gate-map.css",
-      "sha256": "847d518c4e6a1bc4b3863a8273463104e618af4a8a77bc4b3d77ed015072e6b7",
-      "bytes": 7398
+      "sha256": "bbca6902cb26b06f43481977f8050e18bbe7e7f1a6e6c15eb7d053a3777cd352",
+      "bytes": 17876
     },
     {
       "path": "forest-gate-map.js",
-      "sha256": "e358b59a1d460a1e5d459350539bc6d1d6679fc9244a80be6c0483ac8f63a4a6",
-      "bytes": 11739
+      "sha256": "895111e82d6ab68904bff71ecfa17da41fcf715b61339d45a6e1f351449e24a3",
+      "bytes": 13395
     },
     {
       "path": "index.html",
-      "sha256": "f40aeb6a5929b75583a595643760208614168915d9ea19dff9211a079360219f",
-      "bytes": 3754
+      "sha256": "f45dc4e4874ada9959d7d0ed350e3191f8e1346c534f9f63f08f57cf044579c4",
+      "bytes": 3742
     },
     {
       "path": "main.js",
