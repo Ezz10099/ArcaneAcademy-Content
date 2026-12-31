@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 275,
-  "label": "Forest Gate comes alive, smoother",
+  "version": 276,
+  "label": "Forest Gate in moving layers",
   "entry": "index.html",
   "files": [
     {
@@ -1522,6 +1522,11 @@
       "bytes": 277795
     },
     {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-base.webp",
+      "sha256": "dd3be55f289f177b416a2f9038985627d872033431476343e20099a0d0faeff8",
+      "bytes": 368992
+    },
+    {
       "path": "final-assets/expedition/location-backgrounds/forest-gate-bridge-lamp.webp",
       "sha256": "b1b5d73eb3f09d3d8f6126d1bcc28cc66b95e9d724bcb6588fb71e81738e24b7",
       "bytes": 10366
@@ -1542,19 +1547,64 @@
       "bytes": 49925
     },
     {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-river-1.webp",
+      "sha256": "37f71990dd5bb95457377928458d634549f5bafdb08b181738728bf9246311a5",
+      "bytes": 175194
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-river-2.webp",
+      "sha256": "488a7a60b26ef6ae39b9fa3075ae667ff833e28f1e29733940cbec778c4fa5d7",
+      "bytes": 35618
+    },
+    {
       "path": "final-assets/expedition/location-backgrounds/forest-gate-route.webp",
       "sha256": "8e8d52b21691ea9417e3b39b2fa7078b0f66b8471ce1646dab53b63da0df8581",
       "bytes": 350644
     },
     {
-      "path": "final-assets/expedition/location-backgrounds/forest-gate-water-glint.webp",
-      "sha256": "20256a111202e0354c12b0ecc20b80972bec17d97bf136c7c5537208dfb62b84",
-      "bytes": 2530
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-bough.webp",
+      "sha256": "63216836258b747607009d0529a19d66c3ce1abb548fd8497bece2c16a7f23bc",
+      "bytes": 8234
     },
     {
-      "path": "final-assets/expedition/location-backgrounds/forest-gate-water-mask.webp",
-      "sha256": "35162830312c0513fa1a519f65a2e0f36a439d56b64f99c525fdfc113a4689bb",
-      "bytes": 7152
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-canopy.webp",
+      "sha256": "f74a4c6fce87dbd2fa949df1249b6ba4271583e4f7223f92cf23c12898c51b89",
+      "bytes": 33910
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-fern-left.webp",
+      "sha256": "e501e22fe67eb0a4ac28d9cac4c850b68cfc4e1b8897b4aceed44afe9342f040",
+      "bytes": 27706
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-fern-right.webp",
+      "sha256": "b0aaa9dabee40559fc3db54a80336e6f6c2bae61710926c4f8e09b17633a24da",
+      "bytes": 10368
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-oak.webp",
+      "sha256": "31cd5741a876438635a17cacf65db0db5e819e9e385e896626dd05be882da5c8",
+      "bytes": 23552
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-pines-far.webp",
+      "sha256": "e29d43a90874f3820a049c6735aa2f9952867c0c1612762ca3c6924c6275822d",
+      "bytes": 21796
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-pines-gate.webp",
+      "sha256": "2f4c57e3a2cbbcc079a278b8567c459e6b40455a904752834f6779f99811bcf6",
+      "bytes": 18118
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-pines-left.webp",
+      "sha256": "f8ba3fead17c30d86df3b5065f364caf13bc8989c905dc78a93c8bf7ecbec66f",
+      "bytes": 19234
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-tree-pines-right.webp",
+      "sha256": "e531909d723acbe1337faeb1bc76aedfb9ab92dc20a6d37d815da510991b926a",
+      "bytes": 13810
     },
     {
       "path": "final-assets/expedition/location-backgrounds/heart-of-the-curse-route.webp",
@@ -2133,18 +2183,18 @@
     },
     {
       "path": "forest-gate-map.css",
-      "sha256": "aea6f922fe5b61c746a9b1bd4a3f7adf1e658ae2203dc2a924ec842433beaadc",
-      "bytes": 24139
+      "sha256": "b4463655d2ff2b17e77a33710311e191295bb980d4cdd558f4ecb7c812708dbb",
+      "bytes": 22857
     },
     {
       "path": "forest-gate-map.js",
-      "sha256": "a99d8e7f200c1e52a9e2bba2a313f4f348cad069184bb882f9fdfd5b4df158fa",
-      "bytes": 10656
+      "sha256": "d567bd28de698c82d3c9ebe9af50ea407ea553a48229cd33b12de4d846d952c6",
+      "bytes": 11768
     },
     {
       "path": "index.html",
-      "sha256": "52cd24c9643923d43ca851b35b3b3f0c04b12b185a781739ecf8e070f46fb163",
-      "bytes": 3738
+      "sha256": "bf26169fdac8969fd6b03ef81c1007ffc641839f3156ff8b1b7db6dae4a0f15f",
+      "bytes": 3739
     },
     {
       "path": "main.js",
