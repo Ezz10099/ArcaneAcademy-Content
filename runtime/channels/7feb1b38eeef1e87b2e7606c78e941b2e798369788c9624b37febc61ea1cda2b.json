@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 274,
-  "label": "Forest Gate expedition redesign",
+  "version": 275,
+  "label": "Forest Gate comes alive, smoother",
   "entry": "index.html",
   "files": [
     {
@@ -1522,6 +1522,11 @@
       "bytes": 277795
     },
     {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-bridge-lamp.webp",
+      "sha256": "b1b5d73eb3f09d3d8f6126d1bcc28cc66b95e9d724bcb6588fb71e81738e24b7",
+      "bytes": 10366
+    },
+    {
       "path": "final-assets/expedition/location-backgrounds/forest-gate-emissive-1.svg",
       "sha256": "0b7a6d33d2d66c9427c5efdf3edb225efc3537f1f6739d1b9be4f316722d99a5",
       "bytes": 70109
@@ -1540,6 +1545,16 @@
       "path": "final-assets/expedition/location-backgrounds/forest-gate-route.webp",
       "sha256": "8e8d52b21691ea9417e3b39b2fa7078b0f66b8471ce1646dab53b63da0df8581",
       "bytes": 350644
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-water-glint.webp",
+      "sha256": "20256a111202e0354c12b0ecc20b80972bec17d97bf136c7c5537208dfb62b84",
+      "bytes": 2530
+    },
+    {
+      "path": "final-assets/expedition/location-backgrounds/forest-gate-water-mask.webp",
+      "sha256": "35162830312c0513fa1a519f65a2e0f36a439d56b64f99c525fdfc113a4689bb",
+      "bytes": 7152
     },
     {
       "path": "final-assets/expedition/location-backgrounds/heart-of-the-curse-route.webp",
@@ -2118,18 +2133,18 @@
     },
     {
       "path": "forest-gate-map.css",
-      "sha256": "bbca6902cb26b06f43481977f8050e18bbe7e7f1a6e6c15eb7d053a3777cd352",
-      "bytes": 17876
+      "sha256": "aea6f922fe5b61c746a9b1bd4a3f7adf1e658ae2203dc2a924ec842433beaadc",
+      "bytes": 24139
     },
     {
       "path": "forest-gate-map.js",
-      "sha256": "895111e82d6ab68904bff71ecfa17da41fcf715b61339d45a6e1f351449e24a3",
-      "bytes": 13395
+      "sha256": "a99d8e7f200c1e52a9e2bba2a313f4f348cad069184bb882f9fdfd5b4df158fa",
+      "bytes": 10656
     },
     {
       "path": "index.html",
-      "sha256": "f45dc4e4874ada9959d7d0ed350e3191f8e1346c534f9f63f08f57cf044579c4",
-      "bytes": 3742
+      "sha256": "52cd24c9643923d43ca851b35b3b3f0c04b12b185a781739ecf8e070f46fb163",
+      "bytes": 3738
     },
     {
       "path": "main.js",
