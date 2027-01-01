@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 278,
-  "label": "Fix crowded pre-battle with five fighters",
+  "version": 279,
+  "label": "New rarity card frames",
   "entry": "index.html",
   "files": [
     {
@@ -13,8 +13,8 @@
     },
     {
       "path": "battle-look.css",
-      "sha256": "10c7a4f0713ef28f07c5879cf81e4ff94131729cf8abd6d91d5beb39047834e1",
-      "bytes": 6158
+      "sha256": "0f6a59ebd0eb336c0a85630b497cdb853191bd2bbbd102e8fa2d9b173f89327c",
+      "bytes": 13145
     },
     {
       "path": "battle-renderer-proof.html",
@@ -1883,13 +1883,13 @@
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/common-battle-mask.webp",
-      "sha256": "8762e3aa47646affc7abb69cbc390b00c453520cbc126f83d86b623ade1528a9",
-      "bytes": 940
+      "sha256": "8e2a7fffe4aacd7c434368260ac61392315f2ddc06b0e0abffaadae541ef1148",
+      "bytes": 2484
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/common-battle.webp",
-      "sha256": "f53eb9b59f6e83d11fcfa3b8ee1e7b79bbc064be560c3bde6cc8326b9d6196bd",
-      "bytes": 18082
+      "sha256": "1665fdcd89d923045d4cbca983f8c708a2f4cf79a84666f33a4aae81e727b85d",
+      "bytes": 48552
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/common-roster-mask.webp",
@@ -1903,13 +1903,13 @@
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/epic-battle-mask.webp",
-      "sha256": "c477c26e122af6fdd67996246b70864a3546264a6c11444858ea62dadf71ff77",
-      "bytes": 1368
+      "sha256": "8e2a7fffe4aacd7c434368260ac61392315f2ddc06b0e0abffaadae541ef1148",
+      "bytes": 2484
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/epic-battle.webp",
-      "sha256": "363bead1b2b0358307ea409ea78b1d1a5c4e8e17df41d2f5a4cb772b55f0f6df",
-      "bytes": 32878
+      "sha256": "36ac71e0d4138e20946696d96390a289eb897b5470ab01a74cebe6f88904c033",
+      "bytes": 66408
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/epic-roster-mask.webp",
@@ -1923,13 +1923,13 @@
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/legendary-battle-mask.webp",
-      "sha256": "1b17e4a1d5c0dd0d633c5fcc6c6bad29b965c58aa86a6508ba0f03314b57b998",
-      "bytes": 1964
+      "sha256": "8e2a7fffe4aacd7c434368260ac61392315f2ddc06b0e0abffaadae541ef1148",
+      "bytes": 2484
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/legendary-battle.webp",
-      "sha256": "71c447f92545e1e37289edf8044f08abda54335e6756a135ec0a8a30a4cd1939",
-      "bytes": 45268
+      "sha256": "d92a3a8197d139ee697de5462293538b5d3bc91e09d9d780e9e38359c9823b83",
+      "bytes": 85498
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/legendary-roster-mask.webp",
@@ -1943,13 +1943,13 @@
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/rare-battle-mask.webp",
-      "sha256": "b50b099dcc387cf211aa00e9ef0897b92e42fb1bdbc60e2560d31c09ca9d3425",
-      "bytes": 998
+      "sha256": "8e2a7fffe4aacd7c434368260ac61392315f2ddc06b0e0abffaadae541ef1148",
+      "bytes": 2484
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/rare-battle.webp",
-      "sha256": "d35fd2daea0cec83fd90a2c2e4bff00fdb9b76bc5df2c09306e064e695b668b6",
-      "bytes": 28588
+      "sha256": "eadb3b053976e283edf047a22f63314d0590ed89e7058dc33ac975718b75d36e",
+      "bytes": 63652
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/rare-roster-mask.webp",
@@ -1963,13 +1963,13 @@
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/uncommon-battle-mask.webp",
-      "sha256": "119cae6bc6cfff102ba3bf995b2c94addd825c16e6e105f07f37d290b464538a",
-      "bytes": 828
+      "sha256": "8e2a7fffe4aacd7c434368260ac61392315f2ddc06b0e0abffaadae541ef1148",
+      "bytes": 2484
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/uncommon-battle.webp",
-      "sha256": "402b23599395a6683327cb47b0b8dcb0044630fd5cb8deaa9340f9bf48eb79c0",
-      "bytes": 23218
+      "sha256": "c496b68a8437ec0a515701739966eb757cf15ada61b0beb261dbb3f59ce5c56b",
+      "bytes": 52418
     },
     {
       "path": "final-assets/trainees/approved-rarity-frames/uncommon-roster-mask.webp",
