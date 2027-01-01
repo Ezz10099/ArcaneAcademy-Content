@@ -1,0 +1,69 @@
+/* ---------- shared gilded plate ---------- */
+.game-root.formation-view .deployment-heading { width: auto; max-width: 62%; grid-template-columns: 44px auto; }
+.game-root.formation-view .deployment-heading > div { padding: 4px 16px 5px; border: 1px solid #b58d46; border-radius: 8px; background: linear-gradient(#141d30ee, #0a101cee); box-shadow: inset 0 0 0 2px #05080f, inset 0 0 0 3px #7c622f66; display: grid; }
+.game-root.formation-view .deployment-heading strong { font: 700 17px/1.15 Georgia, serif; color: #f0d58e; overflow: visible; }
+.game-root.formation-view .deployment-heading small { font: 600 11px/1.2 Georgia, serif; color: #d9d3c4; }
+
+/* ---------- power comparison, labelled ---------- */
+.game-root.formation-view .deployment-power { top: calc(70px + env(safe-area-inset-top, 0px)); }
+.game-root.formation-view .deployment-power-side { gap: 8px; padding: 4px 10px 4px 5px; border: 1px solid #b58d4680; background: #0a101cd9; align-items: center; }
+.game-root.formation-view .deployment-power-side:last-child { padding: 4px 5px 4px 10px; text-align: right; }
+.game-root.formation-view .deployment-power-side > span:not(.deployment-power-portrait) { display: grid; }
+.game-root.formation-view .deployment-power small { font: 600 10px/1.2 system-ui, sans-serif; color: #b9c2cf; }
+.game-root.formation-view .deployment-power .deployment-danger b { color: #ff9d8a; }
+
+/* ---------- level plaques sit at the feet ---------- */
+.deployment-level, .deployment-level.enemy { border-color: #b58d46; background: #0b111cd9; color: #f1e2b8; }
+.deployment-level.enemy { border-color: #a8605f; color: #ffd0cb; }
+
+/* ---------- roster: only the cards you own ---------- */
+.game-root.formation-view .formation-deployment.has-reserves { --deployment-tray-height: calc(188px + env(safe-area-inset-bottom, 0px)); }
+.game-root.formation-view .deployment-roster { grid-auto-rows: 100%; }
+.game-root.formation-view .deployment-roster-row:not(:has(.deployment-trainee)) { display: none; }
+.game-root.formation-view .deployment-roster-empty { visibility: hidden; }
+.game-root.formation-view .deployment-roster-row { display: flex; justify-content: center; }
+.game-root.formation-view .deployment-roster .deployment-trainee { width: calc((100% - 24px) / 5); flex: 0 0 calc((100% - 24px) / 5); }
+.game-root.formation-view .deployment-roster-empty { display: none; }
+.game-root.formation-view .deployment-tray { grid-template-rows: auto minmax(0, 1fr) 54px; background: linear-gradient(180deg, transparent, #060c16f2 18%); border-top: 0; }
+.game-root.formation-view .deployment-tray:not(.has-notice) { grid-template-rows: minmax(0, 1fr) 54px; }
+.deployment-tray-heading { text-align: center; font: 600 12px Georgia, serif; color: #f0d58e; }
+
+/* ---------- the same gold button as Forest Gate ---------- */
+.game-root.formation-view .deployment-go.deployment-start { justify-self: center; width: min(300px, 80%) !important; height: 52px; min-height: 52px; border: 0 !important; border-radius: 0; box-shadow: none !important; background: url("./final-assets/trainees/action-gold.webp") center / 100% 100% no-repeat !important; color: #4a2a06 !important; text-shadow: 0 1px 0 #ffe9ad; font: 700 18px Georgia, serif; letter-spacing: .02em; filter: drop-shadow(0 0 8px #ffc85a66) drop-shadow(0 3px 5px #000a); }
+.game-root.formation-view .deployment-go.deployment-start::before, .game-root.formation-view .deployment-go.deployment-start::after { content: none !important; }
+
+/* ---------- battle: cleaner top, bigger cards ---------- */
+.battle-match-stage { display: none; }
+.game-root.battle-view .battle-match-hud .battle-match-center b { display: none; }
+.game-root.battle-view .battle-team-numbers small { display: none; }
+.game-root.battle-view .battle-team-hp { height: 10px; border-radius: 5px; border-color: #b58d46aa; }
+.game-root.battle-view .battle-match-center { min-width: 12px; }
+.game-root.battle-view .battle-mote { display: none; }
+
+/* ---------- defeat: part of the game, not a web popup ---------- */
+.content-dialog.battle-defeat-dialog { text-align: center; font-family: Georgia, serif; background: linear-gradient(#17213a, #0a101c); border: 1px solid #b58d46; box-shadow: inset 0 0 0 3px #05080f, inset 0 0 0 4px #7c622f88, 0 12px 40px #000c; padding: 22px 18px 18px; }
+.content-dialog.battle-defeat-dialog header { justify-content: center; position: relative; }
+.content-dialog.battle-defeat-dialog h2 { font-size: 30px; color: #f0d58e; }
+.content-dialog.battle-defeat-dialog header button { position: absolute; right: -6px; top: -10px; min-height: 36px; padding: 6px 10px; background: transparent; border: 0; color: #b9c2cf; }
+.content-dialog.battle-defeat-dialog .content-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.content-dialog.battle-defeat-dialog .content-actions button { background: linear-gradient(#22304c, #121b2e); border: 1px solid #b58d46; }
+.content-dialog.battle-defeat-dialog .content-actions [data-view="HEROES"] { grid-column: 1 / -1; min-height: 52px; border: 0; color: #4a2a06; font-weight: 700; font-size: 17px; background: url("./final-assets/trainees/action-gold.webp") center / 100% 100% no-repeat; }
+
+/* ---------- keep every fighter on screen ---------- */
+.game-root.battle-view.formation-view .deployment-field :is(.phaser-battle-host, .deployment-plane, .battle-dom-fallback, .deployment-engraving) {
+  --formation-plane-height: min(100cqh, calc(93cqw * 560 / var(--battlefield-width)));
+  width: min(93cqw, calc(100cqh * var(--battlefield-width) / 560));
+  bottom: calc(72px - var(--formation-plane-height) * 69 / 560);
+}
+
+.deployment-field.renderer-ready .deployment-level { opacity: 1; }
+.deployment-level { z-index: 6; font-size: 11px; }
+
+/* top team health bars removed */
+.game-root.battle-view .battle-field-label.battle-match-hud { display: none !important; }
+
+.deployment-field .deployment-level { font-size: 10px; line-height: 12px; padding-block: 0; }
+
+/* spot markers appear only while a fighter is being placed */
+.formation-deployment .deployment-engraving { opacity: 0; transition: opacity .15s; }
+.formation-deployment.placing-trainee .deployment-engraving { opacity: 1; }

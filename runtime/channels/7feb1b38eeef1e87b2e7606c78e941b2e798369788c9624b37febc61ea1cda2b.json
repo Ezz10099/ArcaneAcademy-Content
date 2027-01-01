@@ -2,8 +2,8 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 277,
-  "label": "Clearer pre-battle and battle screens",
+  "version": 278,
+  "label": "Fix crowded pre-battle with five fighters",
   "entry": "index.html",
   "files": [
     {
@@ -13,8 +13,8 @@
     },
     {
       "path": "battle-look.css",
-      "sha256": "ddc1260684a5d61e5e3b26a3587b70232775c9af52bd37b0cad868c0b874ecd1",
-      "bytes": 5837
+      "sha256": "10c7a4f0713ef28f07c5879cf81e4ff94131729cf8abd6d91d5beb39047834e1",
+      "bytes": 6158
     },
     {
       "path": "battle-renderer-proof.html",
@@ -2203,8 +2203,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "7ddb135417d83fe36bb5a35b0036c3a505b2f07bb6cd7c5b8ac12559bd64a518",
-      "bytes": 172889
+      "sha256": "723b1847b5939486a338c2d08f69bd3a22e3284da85fbbe4260d415416ad2e20",
+      "bytes": 172110
     },
     {
       "path": "manifest.webmanifest",
@@ -2298,8 +2298,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "e1e19eba8b78322cb025ac56258f2e74f9205948b6ea92b309674d405eb39073",
-      "bytes": 188751
+      "sha256": "0ad10b9227fb85d04278a60d09c89479a5d46c59cd759dd2c746262ddb348ed5",
+      "bytes": 190167
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2403,8 +2403,8 @@
     },
     {
       "path": "src/game/data.js",
-      "sha256": "18d1fc884a8b994aae2166c091fed68e92521e7cbb231238978d800782102f50",
-      "bytes": 42932
+      "sha256": "2a8ead00ef8b55c71883e54b15021257689632728d9220aaea9a6cb6c82fb867",
+      "bytes": 42931
     },
     {
       "path": "src/game/enemy-balance.js",
