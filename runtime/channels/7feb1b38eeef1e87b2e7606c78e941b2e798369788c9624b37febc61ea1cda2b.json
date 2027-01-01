@@ -2,14 +2,19 @@
   "schema": 2,
   "engine": 2,
   "shellId": "7feb1b38eeef1e87b2e7606c78e941b2e798369788c9624b37febc61ea1cda2b",
-  "version": 276,
-  "label": "Forest Gate in moving layers",
+  "version": 277,
+  "label": "Clearer pre-battle and battle screens",
   "entry": "index.html",
   "files": [
     {
       "path": "app-icon.svg",
       "sha256": "254de619ad036ee047fed8fd373ee51dee2c18cb5c04553d7c9d6d8bb251bf00",
       "bytes": 1952
+    },
+    {
+      "path": "battle-look.css",
+      "sha256": "ddc1260684a5d61e5e3b26a3587b70232775c9af52bd37b0cad868c0b874ecd1",
+      "bytes": 5837
     },
     {
       "path": "battle-renderer-proof.html",
@@ -2193,13 +2198,13 @@
     },
     {
       "path": "index.html",
-      "sha256": "bf26169fdac8969fd6b03ef81c1007ffc641839f3156ff8b1b7db6dae4a0f15f",
-      "bytes": 3739
+      "sha256": "970f508fb26c480eb5bee1cf3ceb4dbd43fe53d2a316109deb4f5036c39b8eee",
+      "bytes": 3799
     },
     {
       "path": "main.js",
-      "sha256": "ad857065a17562485dd652d99460e77654a8e9bf12a05145bff6dc77af2f02d5",
-      "bytes": 173185
+      "sha256": "7ddb135417d83fe36bb5a35b0036c3a505b2f07bb6cd7c5b8ac12559bd64a518",
+      "bytes": 172889
     },
     {
       "path": "manifest.webmanifest",
@@ -2293,8 +2298,8 @@
     },
     {
       "path": "src/battle/phaser-battle-renderer.js",
-      "sha256": "b69c7920efd3b1c809542e4a2d58a8f1705c04f440d7131de2b595516b55d684",
-      "bytes": 188887
+      "sha256": "e1e19eba8b78322cb025ac56258f2e74f9205948b6ea92b309674d405eb39073",
+      "bytes": 188751
     },
     {
       "path": "src/battle/phaser-renderer-proof.js",
@@ -2398,7 +2403,7 @@
     },
     {
       "path": "src/game/data.js",
-      "sha256": "6c5a9a14b74dacd03e387bea4b45f0810a75c6e4454629ce8297983fc287f97b",
+      "sha256": "18d1fc884a8b994aae2166c091fed68e92521e7cbb231238978d800782102f50",
       "bytes": 42932
     },
     {
